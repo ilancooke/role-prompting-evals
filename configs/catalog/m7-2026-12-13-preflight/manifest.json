@@ -1,0 +1,67 @@
+{
+  "retrieved_at": "2026-12-13T21:34:53.877691+00:00",
+  "inference_calls": 0,
+  "files": {
+    "openai--gpt-6.2-sol-endpoints.json": {
+      "sha256": "6320ffe8e6833566700e73de1ccfbb4a3ad0058140fab09e2bb91e3007328406",
+      "url": "https://openrouter.ai/api/v1/models/openai/gpt-6.2-sol/endpoints"
+    },
+    "google--gemini-4-neon-endpoints.json": {
+      "sha256": "d0bc1219beec84edd4e2f45552bf32d51a4af473ed4263612bcc0abb6a1368c1",
+      "url": "https://openrouter.ai/api/v1/models/google/gemini-4-neon/endpoints"
+    },
+    "models.json": {
+      "sha256": "b2bccdecd1496c85f27e8bd867f1d8d15ec65f38ca6e6e95cebb452cf1243653",
+      "url": "https://openrouter.ai/api/v1/models"
+    },
+    "qwen--qwen4-35b-a3b-endpoints.json": {
+      "sha256": "b3f6c32c19bfe8371ed33ee4d2e4d92cc7c75fc36b660501b1f70d1e0eed21ea",
+      "url": "https://openrouter.ai/api/v1/models/qwen/qwen4-35b-a3b/endpoints"
+    },
+    "deepseek--deepseek-v4.1-flash-1017-endpoints.json": {
+      "sha256": "71fb7c3a1307006495a69e23253f4ed62aa08d06b3c85a9638cb81968f2740ec",
+      "url": "https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash-1017/endpoints"
+    },
+    "anthropic--claude-opus-5.5-endpoints.json": {
+      "sha256": "79a16fce87892eacaedda282e4fd4c20453ef0346f6367775e7fad73180aeaca",
+      "url": "https://openrouter.ai/api/v1/models/anthropic/claude-opus-5.5/endpoints"
+    },
+    "anthropic--claude-sonnet-5.5-endpoints.json": {
+      "sha256": "b45d428185094cac8a78e4e005f9c4c11918af7721528c38aef67ab3dcbae759",
+      "url": "https://openrouter.ai/api/v1/models/anthropic/claude-sonnet-5.5/endpoints"
+    }
+  },
+  "checks": {
+    "gpt": {
+      "model": "openai/gpt-6.2-sol",
+      "endpoint": "openai",
+      "same_selected_provider_capabilities_and_prices": true
+    },
+    "claude": {
+      "model": "anthropic/claude-sonnet-5.5",
+      "endpoint": "anthropic",
+      "same_selected_provider_capabilities_and_prices": true
+    },
+    "gemini": {
+      "model": "google/gemini-4-neon",
+      "endpoint": "google-vertex/global",
+      "same_selected_provider_capabilities_and_prices": true
+    },
+    "qwen": {
+      "model": "qwen/qwen4-35b-a3b",
+      "endpoint": "alibaba",
+      "same_selected_provider_capabilities_and_prices": true
+    },
+    "opus": {
+      "model": "anthropic/claude-opus-5.5",
+      "endpoint": "anthropic",
+      "same_selected_provider_capabilities_and_prices": true
+    },
+    "deepseek": {
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "endpoint": "deepinfra/fp8",
+      "same_selected_provider_capabilities_and_prices": true
+    }
+  },
+  "note": "Supplemental preflight; frozen request snapshot bindings unchanged. Retrieved through tool-dispatched curl because Python networking cannot resolve DNS."
+}

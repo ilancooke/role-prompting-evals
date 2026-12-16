@@ -1,0 +1,20 @@
+{
+  "analysis_version": "m8-analysis-v1",
+  "input_ledger_sha256": "424a41c3c4f177e6c9cb713d911080b114cb8796dd589c8b9d36655f35a98b72",
+  "files": {
+    "agreement.csv": "28d148be68c1b194bf4a0e22e516aeb6277ba57b4fa886593d53a0a228bfc04e",
+    "agreement_and_audits.png": "75c34f851556cbdf775e32deef2134145f749acc6bddd0ecaa715c0b1bba0e59",
+    "analysis.json": "ea7b66ae989506964d1fd8f83e682cbcae7c0f4d63bfe908e99d0162a8e8121b",
+    "audits.csv": "c919e09895399990d1b257f58a7d7a8094c8b51692f612f380be9fbbe7bd8e31",
+    "base_observations.csv": "ce4de042f3732aff3ef4527360b40e3c4228ca5da4b870d616f24494745c4248",
+    "generation_operations.png": "9483e13a1beb014f1b6f5e85e53819fe550dfe7b02612063fc34f368f4f6b65b",
+    "operations.csv": "a9a309b384e790d2441419ab70c4f1d22ba4b5d6d82ea436eb327d5e4b86dade",
+    "paired_differences.csv": "2efa3688d8d827f5b5affecd423d8e320e5c3b005a29ea0ae04fbcf54d68da29",
+    "paired_summary.csv": "d7e59ea0bcce436211318156d6978c408b60ed96f9796d23cfb499a98d1ca427",
+    "preference_breakdowns.png": "624029f2db5ad9fbf8e30fd0e2001a739333a0aae7e4d96585c52a2b8c10e2c9",
+    "preference_overall.png": "2482cea9e9e60776da4ac68f5826932efdbd60dfb91bbe4d8266fcf42ea5546d",
+    "preferences.csv": "c72c21d99c7f342f3582cf61612a6217d06217b52cd560c0c63fc26db553a3ae",
+    "task_scores.csv": "221721ec12c1efd141c19fd1c3739950c9fd782fc3e7c08ec4c405d67fd9ad6d",
+    "verdict_distributions.png": "b93b8e4c7b17d377139b407f0c1e6beb6a6783801d2980a03e1c5ebe11be03a1"
+  }
+}

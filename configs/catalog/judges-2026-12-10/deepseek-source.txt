@@ -1,0 +1,279 @@
+DeepSeek V4.1 Flash 1017 - API Pricing & Benchmarks | OpenRouter (https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017)
+citeturn7view0 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017","lineno":2316}); Total lines: 2438
+L2158: Artificial Analysis  | DeepSeek V4.1 Flash 1017 (Max) HLE-Diamond  | 25.3%
+L2159: Artificial Analysis  | DeepSeek V4.1 Flash 1017 (Max) Terminal-Bench 4.1  | 32.3%
+L2164: Artificial Analysis  | DeepSeek V4.1 Flash 1017 (Max) Terminal-Bench-Science  | 12.9%
+L2165: Artificial Analysis  | DeepSeek V4.1 Flash 1017 (Max) CritPt v2 (Hard Subset)  | 25.0%
+L2166: Artificial Analysis  | DeepSeek V4.1 Flash 1017 (Max) CritPt v2  | 50.6%
+L2167: Artificial Analysis  | DeepSeek V4.1 Flash 1017 (Max) AA-Omniscience Accuracy  | 39.6%
+L2168: Artificial Analysis  | DeepSeek V4.1 Flash 1017 (Max) AA-Omniscience Non-Hallucination Rate  | 35.9%
+L2169: Artificial Analysis  | DeepSeek V4.1 Flash 1017 (Max) CWE-Bench-AA  | 69.0%
+L2170: Artificial Analysis  | DeepSeek V4.1 Flash 1017 (Max) DeepsecBench-AA  | 25.0%
+L2171: Artificial Analysis  | DeepSeek V4.1 Flash 1017 (Max) CyberGym-E2E-AA  | 76.0%
+L2172: Artificial Analysis  | DeepSeek V4.1 Flash 1017 (Max) MLCR-AA  | 26.7%
+L2173: Artificial Analysis  | DeepSeek V4.1 Flash 1017 (Max) MMMU-Pro  | 81.0%
+L2174: Artificial Analysis  | DeepSeek V4.1 Flash 1017 (Max) VIALS-AA  | 40.0%
+L2175: Artificial Analysis  | DeepSeek V4.1 Flash 1017 (Max) MKA Climb  | 39.0%
+L2176: Artificial Analysis  | DeepSeek V4.1 Flash 1017 (Non-reasoning) Intelligence Index  | 19.0
+L2177: Artificial Analysis  | DeepSeek V4.1 Flash 1017 (Non-reasoning) Finance & Accounting Index  | 37.0
+L2178: Artificial Analysis  | DeepSeek V4.1 Flash 1017 (Non-reasoning) Strategy & Ops Index  | 40.0
+L2179: Artificial Analysis  | DeepSeek V4.1 Flash 1017 (Non-reasoning) Legal Index  | 32.0
+L2180: Artificial Analysis  | DeepSeek V4.1 Flash 1017 (Non-reasoning) Engineering Index  | 25.0
+L2181: Artificial Analysis  | DeepSeek V4.1 Flash 1017 (Non-reasoning) Economics Index  | 32.0
+L2182: Artificial Analysis  | DeepSeek V4.1 Flash 1017 (Non-reasoning) Openness Index  | 44.0
+L2183: Artificial Analysis  | DeepSeek V4.1 Flash 1017 (Non-reasoning) AutomationBench-AA  | 48.8%
+L2184: Artificial Analysis  | DeepSeek V4.1 Flash 1017 (Non-reasoning) GDP.pdf  | 4.4%
+L2185: Artificial Analysis  | DeepSeek V4.1 Flash 1017 (Non-reasoning) HLE  | 11.5%
+L2186: Artificial Analysis  | DeepSeek V4.1 Flash 1017 (Non-reasoning) AA-LCR  | 57.3%
+L2187: Artificial Analysis  | DeepSeek V4.1 Flash 1017 (Non-reasoning) GDPval-AA  | 41.0%
+L2188: Artificial Analysis  | DeepSeek V4.1 Flash 1017 (Non-reasoning) CritPt  | 0.3%
+L2189: Artificial Analysis  | DeepSeek V4.1 Flash 1017 (Non-reasoning) HLE-Diamond  | 7.1%
+L2190: Artificial Analysis  | DeepSeek V4.1 Flash 1017 (Non-reasoning) Terminal-Bench 4.1  | 9.1%
+L2191: Artificial Analysis  | DeepSeek V4.1 Flash 1017 (Non-reasoning) SciCode  | 38.5%
+L2192: Artificial Analysis  | DeepSeek V4.1 Flash 1017 (Non-reasoning) Terminal-Bench 4.0  | 9.1%
+L2193: Artificial Analysis  | DeepSeek V4.1 Flash 1017 (Non-reasoning) FrontierCode-AA 2.0  | 6.1%
+L2194: Artificial Analysis  | DeepSeek V4.1 Flash 1017 (Non-reasoning) Terminal-Bench-Science  | 2.4%
+L2195: Artificial Analysis  | DeepSeek V4.1 Flash 1017 (Non-reasoning) CritPt v2 (Hard Subset)  | 1.0%
+L2196: Artificial Analysis  | DeepSeek V4.1 Flash 1017 (Non-reasoning) CritPt v2  | 4.9%
+L2197: Artificial Analysis  | DeepSeek V4.1 Flash 1017 (Non-reasoning) AA-Omniscience Accuracy  | 21.9%
+L2198: Artificial Analysis  | DeepSeek V4.1 Flash 1017 (Non-reasoning) AA-Omniscience Non-Hallucination Rate  | 74.7%
+L2199: Artificial Analysis  | DeepSeek V4.1 Flash 1017 (Non-reasoning) MMMU-Pro  | 69.0%
+L2200: Design Arena  | DeepSeek-V4.1-Flash (1017) Agents Arena Spreadsheet Elo  | 1286
+L2201: Design Arena  | DeepSeek-V4.1-Flash (1017) Models Arena 3D Elo  | 1326
+L2202: Design Arena  | DeepSeek-V4.1-Flash (1017) Models Arena Asciiart Elo  | 1198
+L2203: Design Arena  | DeepSeek-V4.1-Flash (1017) Models Arena Code Categories Elo  | 1343
+L2204: Design Arena  | DeepSeek-V4.1-Flash (1017) Models Arena Data Visualization Elo  | 1287
+L2205: Design Arena  | DeepSeek-V4.1-Flash (1017) Models Arena Game Development Elo  | 1243
+L2206: Design Arena  | DeepSeek-V4.1-Flash (1017) Models Arena SVG Elo  | 1288
+L2207: Design Arena  | DeepSeek-V4.1-Flash (1017) Models Arena UI Component Elo  | 1269
+L2208: Design Arena  | DeepSeek-V4.1-Flash (1017) Models Arena Website Elo  | 1340
+L2209: Vals AI  | DeepSeek V4.1 Flash 1017 Access to Justice Benchmark  | 73.1%
+L2210: Vals AI  | DeepSeek V4.1 Flash 1017 Code Migration v1.1  | 67.5%
+L2211: Vals AI  | DeepSeek V4.1 Flash 1017 CyberOffense  | 54.8%
+L2212: Vals AI  | DeepSeek V4.1 Flash 1017 EMB v1.1  | 69.2%
+L2213: Vals AI  | DeepSeek V4.1 Flash 1017 Finance Agent v2.1  | 62.9%
+L2214: Vals AI  | DeepSeek V4.1 Flash 1017 Vals Finance Index  | 60.9%
+L2215: Vals AI  | DeepSeek V4.1 Flash 1017 HLAB-Vals-1.1  | 14.2%
+L2216: Vals AI  | DeepSeek V4.1 Flash 1017 Vals Legal Index  | 74.1%
+L2217: Vals AI  | DeepSeek V4.1 Flash 1017 Legal Research Bench v2  | 51.0%
+L2218: Vals AI  | DeepSeek V4.1 Flash 1017 Robo-bench  | 12.5%
+L2219: Vals AI  | DeepSeek V4.1 Flash 1017 Tax Agent Bench  | 44.4%
+L2220: Vals AI  | DeepSeek V4.1 Flash 1017 Terminal-Bench 4.1  | 30.3%
+L2221: Vals AI  | DeepSeek V4.1 Flash 1017 Vals Index  | 59.7%
+L2222: Vals AI  | DeepSeek V4.1 Flash 1017 Vibe Code Bench 1-100 v1.1  | 26.2%
+L2223: Vals AI  | DeepSeek V4.1 Flash 1017 Vibe Code Bench v1.1.1  | 74.6%
+L2224: ## Apps
+L2225: 
+L2226: Public apps that send the most traffic to this model. Good signal for what real production workloads look like — and a hint at which use cases this model is best suited for.
+L2227: 
+L2228: 1.
+L2229: 
+L2230: 【57†Image: Favicon for https://claude.ai/apple-touch-icon.png】
+L2231: 
+L2232: 【58†Claude Code】
+L2233: 
+L2234: Claude Code is Anthropic's agentic coding tool that reads your entire codebase, plans and executes changes across files, runs tests, and iterates on failures, all from natural language prompts.
+L2235: 
+L2236: 18.6T tokens
+L2237: 
+L2238: 2.
+L2239: 【59†Image: Favicon for https://nousresearch.com†t0.gstatic.com】
+L2240: 
+L2241: 【60†Hermes Agent】
+L2242: 
+L2243: Hermes Agent is an open-source, self-improving AI agent by Nous Research that runs persistently with memory across sessions, and builds reusable skills from experience. It comes with 40+ built-in tools, including web search, browser automation, and vision, plus scheduled automations and subagents.
+L2244: 
+L2245: 14.2T tokens
+L2246: 
+L2247: 3.
+L2248: 
+L2249: 【61†Image: Favicon for https://pi.dev/†t0.gstatic.com】
+L2250: 
+L2251: 【62†pi】
+L2252: There are many coding agents, but this one is yours.
+L2253: 
+L2254: 11.3T tokens
+L2255: 
+L2256: 4.
+L2257: 
+L2258: 【63†Image: Favicon for https://www.strix.ai/†t0.gstatic.com】
+L2259: 
+L2260: 【64†Strix】
+L2261: 
+L2262: Open-source AI hackers that find and validate vulnerabilities in your code, APIs, and infrastructure, and open fix PRs.
+L2263: 
+L2264: 11.3T tokens
+L2265: 
+L2266: 5.
+L2267: 
+L2268: 【65†Image: Favicon for https://github.com/deepseek-ai/deepseek-harness†t0.gstatic.com】
+L2269: 
+L2270: 【66†DeepSeek Harness】
+L2271: 
+L2272: new
+L2273: 
+L2274: 5.66T tokens
+L2275: 
+L2276: 【67†DeepSeek: DeepSeek Flash versions】
+L2277: ## Available through EU in-region routing
+L2278: 
+L2279: DeepSeek: DeepSeek V4.1 Flash 1017 is available through EU in-region routing. Requests sent to eu.openrouter.ai are decrypted in the EU and routed only to shared provider endpoints in Europe (the EU/EEA, the UK, and Switzerland).
+L2280: 
+L2281: Providers in Europe
+L2282:     Inceptron
+L2283: Prices in Europe
+L2284:   * Inceptron: $0.18/M tokens input, $0.80/M tokens output
+L2285: Base URL
+L2286:     `https://eu.openrouter.ai/api/v1`
+L2287: Plan
+L2288:     Requires Business or Enterprise. Self-serve on Business: no contract, no monthly minimum. 【68†OpenRouter Business for EU in-region routing】
+L2289: 
+L2290: Fails closed: if no shared provider endpoint in Europe is available, the request errors instead of leaving the region. Requests served by your own BYOK key go to your deployment’s region, which you control. 【69†In-region routing docs】
+L2291: ## Documentation
+L2292: 
+L2293: Guides, cookbooks, blog posts, and tools for building with DeepSeek: DeepSeek V4.1 Flash 1017 on OpenRouter.
+L2294:   * 【70†LLM Refusal: How to Detect It and Fall Back to Another Model Blog post】
+L2295:   * 【71†DeepSeek vs Claude: Price, Quality and Real Usage Compared Blog post】
+L2296:   * 【72†Agent Memory: 4 Designs Tested Across 12 Sessions Blog post】
+L2297:   * 【73†Text-to-SQL Agent: How It Works and What Makes It Accurate Blog post】
+L2298:   * 【74†Run DeepSeek, Kimi and GLM on US or EU Servers Blog post】
+L2299:   * 【75†RAG vs MCP: Which One Should Your Agent Use?Blog post】
+L2300:   * 【76†RAG vs CAG: We Measured Accuracy and Cost at 3 Sizes Blog post】
+L2301:   * 【77†How Much Does an AI Token Cost? Real Prices, Measured Blog post】
+L2302:   * 【78†Context Rot: Why Your AI Agent Gets Worse in Long Sessions Blog post】
+L2303:   * 【79†Best OCR Model for Scanned Documents, Measured Blog post】
+L2304:   * 【80†Build an AI Code Reviewer with OpenRouter Blog post】
+L2305:   * 【81†Open-Weight vs Closed-Weight Models: What's the Difference?Blog post】
+L2306:   * 【82†How to Extract Tables from a PDF with an LLM Blog post】
+L2307:   * 【83†Does DeepSeek V4 Have Vision?Blog post】
+L2308: ## Frequently asked questions
+L2309: 
+L2310: ### What is DeepSeek V4.1 Flash 1017?
+L2311: 
+L2312: DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the deepseek-flash API model name. V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture.
+L2313: ### Where is the DeepSeek V4.1 Flash 1017 documentation?
+L2314: The DeepSeek V4.1 Flash 1017 documentation on OpenRouter includes the 【70†LLM Refusal: How to Detect It and Fall Back to Another Model】 blog post, the 【71†DeepSeek vs Claude: Price, Quality and Real Usage Compared】 blog post, the 【72†Agent Memory: 4 Designs Tested Across 12 Sessions】 blog post, the 【73†Text-to-SQL Agent: How It Works and What Makes It Accurate】 blog post, the 【74†Run DeepSeek, Kimi and GLM on US or EU Servers】 blog post, the 【75†RAG vs MCP: Which One Should Your Agent Use?】 blog post, the 【76†RAG vs CAG: We Measured Accuracy and Cost at 3 Sizes】 blog post, the 【77†How Much Does an AI Token Cost? Real Prices, Measured】 blog post, the 【78†Context Rot: Why Your AI Agent Gets Worse in Long Sessions】 blog post, the 【79†Best OCR Model for Scanned Documents, Measured】 blog post, the 【80†Build an AI Code Reviewer with OpenRouter】 blog post, the 【81†Open-Weight vs Closed-Weight Models: What's the Difference?】 blog post, the 【82†How to Extract Tables from a PDF with an LLM】 blog post, and the 【83†Does DeepSeek V4 Have Vision?】 blog post.
+L2315: The 【4†quickstart】 covers API keys and your first request, and the 【84†API reference】 lists every parameter.
+L2316: ### How much does DeepSeek V4.1 Flash 1017 cost?
+L2317: 
+L2318: DeepSeek V4.1 Flash 1017 costs $0.02/M input tokens and $0.20/M output tokens, with separate rates for Cache Read at $0.001/M tokens.
+L2319: 
+L2320: ### What is the context length of DeepSeek V4.1 Flash 1017?
+L2321: 
+L2322: DeepSeek V4.1 Flash 1017 has a 1,048,576 token context window. It supports up to 384,000 completion tokens.
+L2323: ### Does DeepSeek V4.1 Flash 1017 support tool calling and structured outputs?
+L2324: 
+L2325: Yes. DeepSeek V4.1 Flash 1017 accepts `tools` and `tool_choice` for function calling. It also supports structured outputs via a JSON schema in `response_format`.
+L2326: 
+L2327: ### What inputs and outputs does DeepSeek V4.1 Flash 1017 support?
+L2328: 
+L2329: DeepSeek V4.1 Flash 1017 accepts text and images as input and returns text.
+L2330: ### Which providers serve DeepSeek V4.1 Flash 1017?
+L2331: 
+L2332: DeepSeek V4.1 Flash 1017 is served by 42 providers on OpenRouter: Sail Research, Wafer, Particle AI, Ambient, Cohere, Pearl Research, Tenstorrent, ModelRun [by Modular] and 34 more. Requests are routed to the best available provider, with automatic failover to the others, and you can pin or exclude providers with 【85†provider routing】.
+L2333: 
+L2334: ### When was DeepSeek V4.1 Flash 1017 released?
+L2335: 
+L2336: DeepSeek V4.1 Flash 1017 was released on October 17, 2026.
+L2337: ## Footer
+L2338: 
+L2339: © 2026 OpenRouter, Inc
+L2340: 
+L2341: ### Product
+L2342: 
+L2343:   * 【5†Chat】
+L2344:   * 【3†Ori】
+L2345:   * 【86†Labs】
+L2346:   * 【6†Pricing】
+L2347:   * 【87†Business】
+L2348:   * 【88†Enterprise】
+L2349: 
+L2350: ### Explore
+L2351: 
+L2352:   * 【2†Rankings】
+L2353:   * 【1†Models】
+L2354:   * 【89†Apps】
+L2355:   * 【90†Providers】
+L2356:   * 【91†Benchmarks】
+L2357:   * 【92†Tools】
+L2358:   * 【93†Discover】
+L2359:   * 【94†Collections】
+L2360:   * 【95†Compare】
+L2361:   * 【96†Works With OR】
+L2362:   * 【7†AI for Progress】
+L2363: ### Company
+L2364: 
+L2365:   * 【97†About】
+L2366:   * 【98†Blog】
+L2367:   * 【99†Customers】
+L2368:   * 【100†Careers Hiring】
+L2369:   * 【101†Privacy】
+L2370:   *   * 【102†Terms of Service】
+L2371:   * 【103†Trust Center†trust.openrouter.ai】
+L2372:   * 【104†Support】
+L2373:   * 【105†Data】
+L2374:   * 【106†Brand】
+L2375: 
+L2376: ### Developer
+L2377: 
+L2378:   * 【107†Documentation】
+L2379:   * 【108†API Reference】
+L2380:   * 【109†Developer Platform】
+L2381:   * 【110†Status†status.openrouter.ai】
+L2382:   * 【111†AI Site Map】
+L2383: ### Connect
+L2384: 
+L2385:   * 【112†Discord†discord.gg】
+L2386:   * 【113†GitHub†github.com】
+L2387:   * 【114†LinkedIn†www.linkedin.com】
+L2388:   * 【115†X†twitter.com】
+L2389:   * 【116†YouTube†www.youtube.com】
+L2390: 
+L2391: [Button: Sign up]
+L2392: 
+L2393: [Button: Sign Up]
+L2394: ## More models from 【11†DeepSeek】
+L2395: 【117†DeepSeek V4.1 Flash 1017 (batch)DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on output from a 552B-parameter backbone, an asymmetric split that keeps per-token compute low relative to the model's total size.
+L2396: Image understanding is native to the architecture, with visual and text embeddings trained jointly from the start of pre-training rather than added afterward as in the earlier experimental V4 Flash Vision Exp. It is suited for coding, terminal, and computer-use agents, along with long-horizon tasks that must run to completion across many steps and long-context analysis.
+L2397: Compressed KV caching cuts cache memory to roughly a quarter of the previous Flash generation, significantly reducing costs on agentic workloads. DeepSeek positions it as the cost-efficient tier of the V4.1 family and reports that it exceeds V4 Pro on performance, speed, and task completion time.Text 1.0M context$0.035 / $0.149】
+L2398: 【118†DeepSeek V4.1 Flash 1017 (TEE)DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on output from a 552B-parameter backbone, an asymmetric split that keeps per-token compute low relative to the model's total size.
+L2399: Image understanding is native to the architecture, with visual and text embeddings trained jointly from the start of pre-training rather than added afterward as in the earlier experimental V4 Flash Vision Exp. It is suited for coding, terminal, and computer-use agents, along with long-horizon tasks that must run to completion across many steps and long-context analysis.
+L2400: Compressed KV caching cuts cache memory to roughly a quarter of the previous Flash generation, significantly reducing costs on agentic workloads. DeepSeek positions it as the cost-efficient tier of the V4.1 family and reports that it exceeds V4 Pro on performance, speed, and task completion time.Text 1.0M context$0.30 / $1.20】
+L2401: 【119†DeepSeek Pro Latest This model always redirects to the latest model in the DeepSeek Pro family.Text 1.0M context】
+L2402: 
+L2403: 【120†DeepSeek Flash Latest This model always redirects to the latest model in the DeepSeek Flash family.Text 1.0M context】
+L2404: 【121†DeepSeek V4.1 Flash DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on output from a 552B-parameter backbone, an asymmetric split that keeps per-token compute low relative to the model's total size.
+L2405: Image understanding is native to the architecture, with visual and text embeddings trained jointly from the start of pre-training rather than added afterward as in the earlier experimental V4 Flash Vision Exp. It is suited for coding, terminal, and computer-use agents, along with long-horizon tasks that must run to completion across many steps and long-context analysis.
+L2406: Compressed KV caching cuts cache memory to roughly a quarter of the previous Flash generation, significantly reducing costs on agentic workloads. DeepSeek positions it as the cost-efficient tier of the V4.1 family and reports that it exceeds V4 Pro on performance, speed, and task completion time.Text 1.0M context$0.0498 / $0.1992】
+L2407: 【122†DeepSeek V4.1 Flash (batch)DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on output from a 552B-parameter backbone, an asymmetric split that keeps per-token compute low relative to the model's total size.
+L2408: Image understanding is native to the architecture, with visual and text embeddings trained jointly from the start of pre-training rather than added afterward as in the earlier experimental V4 Flash Vision Exp. It is suited for coding, terminal, and computer-use agents, along with long-horizon tasks that must run to completion across many steps and long-context analysis.
+L2409: Compressed KV caching cuts cache memory to roughly a quarter of the previous Flash generation, significantly reducing costs on agentic workloads. DeepSeek positions it as the cost-efficient tier of the V4.1 family and reports that it exceeds V4 Pro on performance, speed, and task completion time.Text 1.0M context$0.05 / $0.15】
+L2410: 【13†DeepSeek V4 Flash Vision Exp DeepSeek V4 Flash Vision Exp is an experimental vision-enabled version of DeepSeek V4 Flash 0731 from DeepSeek, adding image understanding while matching the base model on text capabilities including agents, reasoning, and world knowledge. It is a sparse mixture-of-experts model with 13B active parameters out of 284B total.
+L2411: It is suited for document and chart understanding, visual question answering, and multimodal agent workflows that interleave text and images.Text 1.0M context$0.2156 / $0.6468】
+L2412: 【14†DeepSeek V4 Pro 0813 DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.Text 1.0M context$0.1386 / $0.4158】
+L2413: 
+L2414: 【123†DeepSeek V4 Flash Latest This model always redirects to the latest model in the DeepSeek V4 Flash family.Text 1.0M context】
+L2415: 【124†DeepSeek V4 Flash 0731 DeepSeek V4 Flash 0731 is a sparse mixture-of-experts model from DeepSeek, with 13B active parameters out of 284B total. This re-post-trained revision is suited for coding, reasoning, and agent workflows. This is the GA release of DeepSeek V4 Flash.Text 1.0M context$0.0458 / $0.27】
+L2416: 【125†DeepSeek V4 Flash 0731 (batch)DeepSeek V4 Flash 0731 is a sparse mixture-of-experts model from DeepSeek, with 13B active parameters out of 284B total. This re-post-trained revision is suited for coding, reasoning, and agent workflows. This is the GA release of DeepSeek V4 Flash.Text 1.0M context$0.048 / $0.144】
+L2417: 【126†DeepSeek V4 Pro 0423 DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding, and long-horizon agent workflows, with strong performance across knowledge, math, and software engineering benchmarks. Built on the same architecture as DeepSeek V4 Flash, it introduces a hybrid attention system for efficient long-context processing.
+L2418: Reasoning efforts high and xhigh are supported; xhigh maps to max reasoning. It is well suited for complex workloads such as full-codebase analysis, multi-step automation, and large-scale information synthesis, where both capability and efficiency are critical Text 1.0M context$0.5122 / $1.572】
+L2419: 【127†DeepSeek V4 Flash 0423 DeepSeek V4 Flash is an efficiency-optimized Mixture-of-Experts model from DeepSeek with 284B total parameters and 13B activated parameters, supporting a 1M-token context window. It is designed for fast inference and high-throughput workloads, while maintaining strong reasoning and coding performance. The model includes hybrid attention for efficient long-context processing. Reasoning efforts `high` and `xhigh` are supported; `xhigh` maps to max reasoning.
+L2420: It is well suited for applications such as coding assistants, chat systems, and agent workflows where responsiveness and cost efficiency are important.Text 1.0M context$0.06986 / $0.1397】
+L2421: 【128†DeepSeek V3.2 Speciale DeepSeek-V3.2-Speciale is a high-compute variant of DeepSeek-V3.2 optimized for maximum reasoning and agentic performance. It builds on DeepSeek Sparse Attention (DSA) for efficient long-context processing, then scales post-training reinforcement learning to push capability beyond the base model.
+L2422: Reported evaluations place Speciale ahead of GPT-5 on difficult reasoning workloads, with proficiency comparable to Gemini-3.0-Pro, while retaining strong coding and tool-use reliability. Like V3.2, it benefits from a large-scale agentic task synthesis pipeline that improves compliance and generalization in interactive environments.Text 131K context】
+L2423: 【129†DeepSeek V3.2 DeepSeek-V3.2 is a large language model designed to harmonize high computational efficiency with strong reasoning and agentic tool-use performance. It introduces DeepSeek Sparse Attention (DSA), a fine-grained sparse attention mechanism that reduces training and inference cost while preserving quality in long-context scenarios.
+L2424: A scalable reinforcement learning post-training framework further improves reasoning, with reported performance in the GPT-5 class, and the model has demonstrated gold-medal results on the 2025 IMO and IOI. V3.2 also uses a large-scale agentic task synthesis pipeline to better integrate reasoning into tool-use settings, boosting compliance and generalization in interactive environments. Users can control the reasoning behaviour with the `reasoning` `enabled` boolean.
+L2425: Learn more in our docs Text 164K context$0.259 / $0.80】
+L2426: 【130†DeepSeek V3.2 Exp DeepSeek-V3.2-Exp is an experimental large language model released by DeepSeek as an intermediate step between V3.1 and future architectures. It introduces DeepSeek Sparse Attention (DSA), a fine-grained sparse attention mechanism designed to improve training and inference efficiency in long-context scenarios while maintaining output quality. Users can control the reasoning behaviour with the `reasoning` `enabled` boolean.
+L2427: Learn more in our docs The model was trained under conditions aligned with V3.1-Terminus to enable direct comparison. Benchmarking shows performance roughly on par with V3.1 across reasoning, coding, and agentic tool-use tasks, with minor tradeoffs and gains depending on the domain.
+L2428: This release focuses on validating architectural optimizations for extended context lengths rather than advancing raw task accuracy, making it primarily a research-oriented model for exploring efficient transformer designs.Text 164K context$0.27 / $0.41】
+L2429: 【131†DeepSeek V3.1 Terminus DeepSeek-V3.1 Terminus is an update to DeepSeek V3.1 that maintains the model's original capabilities while addressing issues reported by users, including language consistency and agent capabilities, further optimizing the model's performance in coding and search agents. It is a large hybrid reasoning model (671B parameters, 37B active) that supports both thinking and non-thinking modes.
+L2430: It extends the DeepSeek-V3 base with a two-phase long-context training process, reaching up to 128K tokens, and uses FP8 microscaling for efficient inference. Users can control the reasoning behaviour with the `reasoning` `enabled` boolean. Learn more in our docs The model improves tool use, code generation, and reasoning efficiency, achieving performance comparable to DeepSeek-R1 on difficult benchmarks while responding more quickly.
+L2431: It supports structured tool calling, code agents, and search agents, making it suitable for research, coding, and agentic workflows.Text 164K context$0.27 / $1】
+L2432: 【132†DeepSeek V3.1 DeepSeek-V3.1 is a large hybrid reasoning model (671B parameters, 37B active) that supports both thinking and non-thinking modes via prompt templates. It extends the DeepSeek-V3 base with a two-phase long-context training process, reaching up to 128K tokens, and uses FP8 microscaling for efficient inference. Users can control the reasoning behaviour with the `reasoning` `enabled` boolean.
+L2433: Learn more in our docs The model improves tool use, code generation, and reasoning efficiency, achieving performance comparable to DeepSeek-R1 on difficult benchmarks while responding more quickly. It supports structured tool calling, code agents, and search agents, making it suitable for research, coding, and agentic workflows. It succeeds the DeepSeek V3-0324 model and performs well on a variety of tasks.Text 164K context$0.25 / $0.95】
+L2434: 【133†DeepSeek V3.1 Base This is a base model, trained only for raw next-token prediction. Unlike instruct/chat models, it has not been fine-tuned to follow user instructions. Prompts need to be written more like training text or examples rather than simple requests (e.g., “Translate the following sentence…” instead of just “Translate this”). DeepSeek-V3.1 Base is a 671B parameter open Mixture-of-Experts (MoE) language model with 37B active parameters per forward pass and a context length of 128K tokens.
+L2435: Trained on 14.8T tokens using FP8 mixed precision, it achieves high training efficiency and stability, with strong performance across language, reasoning, math, and coding tasks.Text 164K context】
+L2436: 【134†R1 Distill Qwen 7B DeepSeek-R1-Distill-Qwen-7B is a 7 billion parameter dense language model distilled from DeepSeek-R1, leveraging reinforcement learning-enhanced reasoning data generated by DeepSeek's larger models. The distillation process transfers advanced reasoning, math, and code capabilities into a smaller, more efficient model architecture based on Qwen2.5-Math-7B.
+L2437: This model demonstrates strong performance across mathematical benchmarks (92.8% pass@1 on MATH-500), coding tasks (Codeforces rating 1189), and general reasoning (49.1% pass@1 on GPQA Diamond), achieving competitive accuracy relative to larger models while maintaining smaller inference costs.Text 131K context】
+

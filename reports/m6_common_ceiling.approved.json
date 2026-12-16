@@ -1,0 +1,123 @@
+{
+  "checkpoint": {
+    "recorded_at": "2026-12-13T14:04:50.735927+00:00",
+    "status": "common_generation_ceiling_approved",
+    "all_generator_max_tokens": 16384,
+    "judge_max_tokens": 4096,
+    "generation_config": "configs/generation.pilot-v5.yaml",
+    "generation_config_sha256": "fbd6f593ceefd648150a31fadeccf3a995e96bdc9b8b32593c7eb76306af4272",
+    "generation_run_id": "m6-pilot-generation-v5",
+    "evaluation_run_id": "m6-pilot-evaluation-v5",
+    "cached_unchanged_generations": 20,
+    "pending_generations": 20,
+    "pending_generation_estimate_usd": "1.430193335",
+    "pending_generation_reservations_usd": "2.1452900025",
+    "m6_spend_usd": "0.28926250",
+    "project_spend_usd": "0.32808770704",
+    "cancelled_before_dispatch_attempt": "183e6040d4894a34ada7cd4d701ac3a5",
+    "cancelled_attempt_cost_usd": "0",
+    "no_unknown_billing": true,
+    "stage_cap_usd": "10",
+    "account_setting_changes_owner_only": true,
+    "authorization_basis": "Owner requested a higher global token limit; common 16384 generation ceiling stated before applying. Owner offered more spend if needed; no increase is currently needed or applied."
+  },
+  "plan": {
+    "kind": "pilot",
+    "generation_requests": 40,
+    "pairs": 20,
+    "base_judgments": 40,
+    "audit_pairs": 4,
+    "audit_judgments": 8,
+    "planned_calls_before_retries": 88,
+    "generation": {
+      "scheduled_requests": 40,
+      "cached_successes": 20,
+      "pending_requests": 20,
+      "maximum_additional_attempts": 59,
+      "estimated_pending_usd": "1.430193335",
+      "reserved_pending_usd": "2.1452900025",
+      "estimated_maximum_attempts_usd": "4.042909005",
+      "reserved_maximum_attempts_usd": "6.0643635075",
+      "estimate_method": "UTF-8 bytes + 256 input-token proxy; max output tokens; highest published text/cache tier",
+      "project_costs": {
+        "measured_usd": "0.32808770704",
+        "prior_spend_usd": "0",
+        "unresolved_reserved_usd": "0",
+        "accounted_usd": "0.32808770704",
+        "unknown_cost_attempts": [],
+        "pending_attempts": []
+      },
+      "stage_costs": {
+        "measured_usd": "0.28926250",
+        "prior_spend_usd": "0",
+        "unresolved_reserved_usd": "0",
+        "accounted_usd": "0.28926250",
+        "unknown_cost_attempts": [],
+        "pending_attempts": []
+      },
+      "budget_within_limits": true,
+      "stage_limit_usd": "10",
+      "project_limit_usd": "25",
+      "inference_calls": 0
+    },
+    "judging": {
+      "scheduled_requests": 48,
+      "cached_successes": 0,
+      "pending_requests": 48,
+      "maximum_additional_attempts": 144,
+      "estimated_pending_usd": "14.208344496",
+      "reserved_pending_usd": "21.3125167440",
+      "estimated_maximum_attempts_usd": "42.625033488",
+      "reserved_maximum_attempts_usd": "63.9375502320",
+      "estimate_method": "UTF-8 bytes + 256 input-token proxy; max output tokens; highest published text/cache tier",
+      "project_costs": {
+        "measured_usd": "0.32808770704",
+        "prior_spend_usd": "0",
+        "unresolved_reserved_usd": "0",
+        "accounted_usd": "0.32808770704",
+        "unknown_cost_attempts": [],
+        "pending_attempts": []
+      },
+      "stage_costs": {
+        "measured_usd": "0.28926250",
+        "prior_spend_usd": "0",
+        "unresolved_reserved_usd": "0",
+        "accounted_usd": "0.28926250",
+        "unknown_cost_attempts": [],
+        "pending_attempts": []
+      },
+      "budget_within_limits": true,
+      "stage_limit_usd": "10",
+      "project_limit_usd": "25",
+      "inference_calls": 0
+    },
+    "judging_estimate_method": "Cold assumption: each candidate uses its full output limit at 4 UTF-8 bytes/token; input byte proxy plus 256, maximum judge output. Not a guaranteed size/billing bound. Replan with --generation-run-id before judging.",
+    "combined": {
+      "estimated_pending_usd": "15.638537831",
+      "reserved_pending_usd": "23.4578067465",
+      "estimated_maximum_attempts_usd": "46.667942493",
+      "reserved_maximum_attempts_usd": "70.0019137395"
+    },
+    "shared_stage": "m6-pilot",
+    "proposed_stage_limit_usd": "30",
+    "proposed_key_total_limit_usd": "31",
+    "proposal_method": "shared stage spend + 1.25 times pending 1.5x reservations, rounded up to dollars",
+    "proposal_fits_project_with_headroom": false,
+    "all_attempt_reservations_fit_project": false,
+    "catalog_sources": [
+      {
+        "path": "configs/catalog/m6-2026-12-13/manifest.json",
+        "sha256": "83a3f9636da59c8aed90be166b402a98281eebedffe2b2f13922b9d4d75b6044",
+        "retrieved_at": "2026-12-13T13:32:02.884553+00:00"
+      },
+      {
+        "path": "configs/catalog/m6-2026-12-13/manifest.json",
+        "sha256": "83a3f9636da59c8aed90be166b402a98281eebedffe2b2f13922b9d4d75b6044",
+        "retrieved_at": "2026-12-13T13:32:02.884553+00:00"
+      }
+    ],
+    "metadata_refresh_required_before_live": true,
+    "paid_execution_authorized": false,
+    "inference_calls": 0
+  }
+}

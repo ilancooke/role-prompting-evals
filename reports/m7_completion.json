@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "milestone": "M7",
+  "status": "accepted",
+  "owner_accepted": true,
+  "completed_at": "2026-12-14T02:50:24.113534+00:00",
+  "protocol_version": "1.0",
+  "counts": {
+    "generation": 400,
+    "pairs": 200,
+    "base": 400,
+    "audit": 80,
+    "tasks": 50
+  },
+  "actual_http_calls": 881,
+  "m7_measured_usd": "9.09235078896",
+  "project_measured_usd": "10.66994483792",
+  "key_usage_usd": "10.669944622",
+  "accounting_complete": true,
+  "offline_tests": 346,
+  "subtests": 36,
+  "zero_call_resumes_passed": true,
+  "actual_relocated_wheel_report_matches": true,
+  "frozen_artifact": "results/frozen/m7-benchmark-evaluation-v1",
+  "inventory_files": 4872,
+  "inventory_sha256": "9dc7067f425e387000360997170e5cee4d7c785844bb0e5f0f48a68a249d7f75",
+  "outstanding_issues": [],
+  "deviations": [
+    "One billed generation transport timeout, reconciled from authenticated evidence and retried once unchanged.",
+    "Owner-requested pause canceled one undispatched reservation, reconciled to $0 with evidence."
+  ],
+  "m8_started": false,
+  "committed": false,
+  "pushed": false,
+  "published": false,
+  "owner_accepted_at": "2026-12-14T02:55:45.292351+00:00",
+  "m8_authorized": false
+}

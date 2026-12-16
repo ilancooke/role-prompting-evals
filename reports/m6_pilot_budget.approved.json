@@ -1,0 +1,101 @@
+{
+  "kind": "pilot",
+  "generation_requests": 40,
+  "pairs": 20,
+  "base_judgments": 40,
+  "audit_pairs": 4,
+  "audit_judgments": 8,
+  "planned_calls_before_retries": 88,
+  "generation": {
+    "scheduled_requests": 40,
+    "cached_successes": 0,
+    "pending_requests": 40,
+    "maximum_additional_attempts": 120,
+    "estimated_pending_usd": "0.792769825",
+    "reserved_pending_usd": "1.1891547375",
+    "estimated_maximum_attempts_usd": "2.378309475",
+    "reserved_maximum_attempts_usd": "3.5674642125",
+    "estimate_method": "UTF-8 bytes + 256 input-token proxy; max output tokens; highest published text/cache tier",
+    "project_costs": {
+      "measured_usd": "0.03882520704",
+      "prior_spend_usd": "0",
+      "unresolved_reserved_usd": "0",
+      "accounted_usd": "0.03882520704",
+      "unknown_cost_attempts": [],
+      "pending_attempts": []
+    },
+    "stage_costs": {
+      "measured_usd": "0",
+      "prior_spend_usd": "0",
+      "unresolved_reserved_usd": "0",
+      "accounted_usd": "0",
+      "unknown_cost_attempts": [],
+      "pending_attempts": []
+    },
+    "budget_within_limits": true,
+    "stage_limit_usd": "10",
+    "project_limit_usd": "25",
+    "inference_calls": 0
+  },
+  "judging": {
+    "scheduled_requests": 48,
+    "cached_successes": 0,
+    "pending_requests": 48,
+    "maximum_additional_attempts": 144,
+    "estimated_pending_usd": "4.539949488",
+    "reserved_pending_usd": "6.8099242320",
+    "estimated_maximum_attempts_usd": "13.619848464",
+    "reserved_maximum_attempts_usd": "20.4297726960",
+    "estimate_method": "UTF-8 bytes + 256 input-token proxy; max output tokens; highest published text/cache tier",
+    "project_costs": {
+      "measured_usd": "0.03882520704",
+      "prior_spend_usd": "0",
+      "unresolved_reserved_usd": "0",
+      "accounted_usd": "0.03882520704",
+      "unknown_cost_attempts": [],
+      "pending_attempts": []
+    },
+    "stage_costs": {
+      "measured_usd": "0",
+      "prior_spend_usd": "0",
+      "unresolved_reserved_usd": "0",
+      "accounted_usd": "0",
+      "unknown_cost_attempts": [],
+      "pending_attempts": []
+    },
+    "budget_within_limits": true,
+    "stage_limit_usd": "10",
+    "project_limit_usd": "25",
+    "inference_calls": 0
+  },
+  "judging_estimate_method": "Cold assumption: each candidate uses its full output limit at 4 UTF-8 bytes/token; input byte proxy plus 256, maximum judge output. Not a guaranteed size/billing bound. Replan with --generation-run-id before judging.",
+  "combined": {
+    "estimated_pending_usd": "5.332719313",
+    "reserved_pending_usd": "7.9990789695",
+    "estimated_maximum_attempts_usd": "15.998157939",
+    "reserved_maximum_attempts_usd": "23.9972369085"
+  },
+  "shared_stage": "m6-pilot",
+  "proposed_stage_limit_usd": "10",
+  "proposed_key_total_limit_usd": "11",
+  "proposal_method": "shared stage spend + 1.25 times pending 1.5x reservations, rounded up to dollars",
+  "proposal_fits_project_with_headroom": true,
+  "all_attempt_reservations_fit_project": false,
+  "catalog_sources": [
+    {
+      "path": "configs/catalog/m6-2026-12-13/manifest.json",
+      "sha256": "83a3f9636da59c8aed90be166b402a98281eebedffe2b2f13922b9d4d75b6044",
+      "retrieved_at": "2026-12-13T13:32:02.884553+00:00"
+    },
+    {
+      "path": "configs/catalog/m6-2026-12-13/manifest.json",
+      "sha256": "83a3f9636da59c8aed90be166b402a98281eebedffe2b2f13922b9d4d75b6044",
+      "retrieved_at": "2026-12-13T13:32:02.884553+00:00"
+    }
+  ],
+  "metadata_refresh_required_before_live": true,
+  "paid_execution_authorized": false,
+  "inference_calls": 0,
+  "owner_spending_authorization": "reports/m6_authorization.json",
+  "metadata_preflight_verified": true
+}

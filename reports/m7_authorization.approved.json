@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "milestone": "M7",
+  "status": "owner_approved",
+  "approved_at": "2026-12-13T21:34:53.881614+00:00",
+  "authorization_basis": "Owner: M7 plan is approved and so is the paid benchmark execution. Approval follows explicit $17 shared M7 cap proposal.",
+  "execution_authorized": true,
+  "shared_stage": "m7-benchmark",
+  "stage_limit_usd": "17",
+  "project_limit_usd": "25",
+  "headroom_usd": "1",
+  "scope": {
+    "tasks": 50,
+    "generation_responses": 400,
+    "pairs": 200,
+    "base_judgments": 400,
+    "audit_pairs": 40,
+    "audit_judgments": 80,
+    "planned_calls_before_retries": 880
+  },
+  "freeze_sha256": "5a8823e0961840d18088af84764761d673b04165a80c8dc130e9ca4d616a769c",
+  "project_spending_before_m7_usd": "1.57759404896",
+  "ledger_prefix_bytes": 3236609,
+  "ledger_prefix_sha256": "aeef0003be653954cb96f007770f4eb04736f437e4db14c07964e6bde0ce6ae9",
+  "reported_key_limit_usd": "50",
+  "reported_available_credit_usd": "28.42",
+  "account_changes_owner_only": true,
+  "agent_account_changes": false,
+  "metadata_snapshot": "configs/catalog/m7-2026-12-13-preflight/manifest.json",
+  "metadata_sha256": "79b3b8307c0f49b63ef88b17152b3f9637fa523ce8d83af0d53335956141ef3a",
+  "m8_m9_authorized": false,
+  "commits_pushes_publication_authorized": false
+}

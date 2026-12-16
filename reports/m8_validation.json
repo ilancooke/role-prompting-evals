@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "milestone": "M8",
+  "recorded_at": "2026-12-14T13:35:06.307548+00:00",
+  "status": "passed",
+  "offline_tests": 391,
+  "subtests": 36,
+  "tests_log": "reports/m8_tests.log",
+  "tests_log_sha256": "4089f38a36cce906e7f3e82b4a56af55f8c78f958d70ae8a88e71cd2c1ff1fb9",
+  "datasets": {
+    "benchmark": 50,
+    "pilot": 5,
+    "sanity": 12,
+    "errors": 0,
+    "previously_reviewed_similarity_flags": 1
+  },
+  "lock_check_passed": true,
+  "locked_sync_dry_run_would_make_no_changes": true,
+  "preexisting_locked_versions_preserved": 82,
+  "current_locked_packages": 126,
+  "analysis_dependencies": {
+    "role-prompting-evals": "0.1.0",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2",
+    "nbformat": "5.11.1",
+    "nbclient": "0.11.0",
+    "ipykernel": "7.4.0"
+  },
+  "acceptance_counts": {
+    "task_clusters": 50,
+    "pairs": 200,
+    "base_judgments": 400,
+    "audit_judgments": 80,
+    "shared_audit_pairs": 40
+  },
+  "frozen_inventory": {
+    "sha256": "9dc7067f425e387000360997170e5cee4d7c785844bb0e5f0f48a68a249d7f75",
+    "files_verified": 4872
+  },
+  "protected_inputs_sha256": {
+    "results/attempts.jsonl": "424a41c3c4f177e6c9cb713d911080b114cb8796dd589c8b9d36655f35a98b72",
+    "results/project.json": "cda2f0087f8e014e38d7e2aa6ad287ffa2f13dbb3cd73508829eeb8f5faed416",
+    "reports/experimental_protocol.md": "5474fc5d1cdeff913316b83ee9913a803fffc2642c6446f654eba53b2f8136b6",
+    "reports/m6_freeze.approved.json": "5a8823e0961840d18088af84764761d673b04165a80c8dc130e9ca4d616a769c",
+    "reports/m7_acceptance.json": "062e7d34fdd962f729d8bfdf6307500aa47668cb7e8a1a2768f8dc85fec18210",
+    "configs/generation.benchmark.frozen.yaml": "1f15c7d4088822b161af8c53e52786b3a67077dc202660b57e85ee1c66d3e506",
+    "configs/judges.benchmark.frozen.yaml": "f81f23d4cd9237f86ad0338266fd84e973c6e18dc7befface78736b8e68f2388",
+    "configs/generation.benchmark.approved.yaml": "e4fcbad9a25d442ac5766a116b1bff463001edbdfc5a410554bd689bd5959dca",
+    "configs/judges.benchmark.approved.yaml": "9f1b4aeb588a7a43b06d47e237453ae2a72a039f13477a4109d41e2369131dcb",
+    "datasets/benchmark.jsonl": "381f7d0dbe9db7c37f54ef2c4f7ff6d3730b3ee9ce5ce82b705767c1fc6725f6",
+    "datasets/pilot.jsonl": "619a7f68cb20c4b13ee195a724e22529382e1b735d090878c762ee4e296c7a4b",
+    "datasets/judge_sanity.jsonl": "4abf979aaaca3eb624c87ce234cbcfbbf9de546c061895c897748ddd15058c0b",
+    "prompts/pairwise_judge.txt": "c5d745061eb77133d720c2671209e340d5c067619da855adeb91452af3b91723",
+    "results/frozen/m7-benchmark-evaluation-v1/inventory.json": "9dc7067f425e387000360997170e5cee4d7c785844bb0e5f0f48a68a249d7f75"
+  },
+  "raw_snapshot_ledger_baseline_and_original_prefix_unchanged": true,
+  "independent_reconstruction": {
+    "independent_aggregation_and_bootstrap_match": true,
+    "independent_t_statistic_matches": true
+  },
+  "repository_notebook": {
+    "code_cells": 7,
+    "execution_counts": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "errors": 0,
+    "stream_outputs": 8
+  },
+  "relocated_notebook": {
+    "code_cells": 7,
+    "execution_counts": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "errors": 0,
+    "stream_outputs": 8
+  },
+  "relocated_installed_wheel": {
+    "path": "/tmp/role-m8-packaged-validation",
+    "cwd_for_cli": "/tmp/role-m8-packaged-validation",
+    "built_wheel_installed": true,
+    "wheel_matches_all_current_source": true,
+    "dependency_population": "Copied installed locked distributions into an isolated venv because the offline cache lacked some artifacts; project installed from its actual wheel.",
+    "original_project_reads_blocked": true,
+    "network_blocked": true,
+    "deepeval_imports_blocked": true,
+    "api_client_construction_blocked": true,
+    "api_credentials_removed": true,
+    "original_m7_report_matches": true,
+    "cli_and_notebook_match_repository_json_and_all_artifact_hashes": {
+      "derived-cli": {
+        "json_matches": true,
+        "artifact_hashes_match": true
+      },
+      "derived-notebook": {
+        "json_matches": true,
+        "artifact_hashes_match": true
+      }
+    }
+  },
+  "wheel": "dist/role_prompting_evals-0.1.0-py3-none-any.whl",
+  "wheel_sha256": "7d6b87a240b3ed0175081fe14124c0af7b7ec0fcb94d9bb3b7c5e81760364a0a",
+  "derived_artifacts": {
+    "analysis_json": 1,
+    "csv_tables": 8,
+    "png_figures": 5,
+    "all_file_hashes_verified": true,
+    "inventory": "reports/m8_artifacts/artifacts.json"
+  },
+  "notebook_sha256": "051af8b162bda390ea74f6ba166b7cc544d8ba7d1aa1cb7fd8441a912acb4c22",
+  "inference_calls": 0,
+  "m8_api_spend_usd": "0",
+  "project_spend_usd": "10.66994483792",
+  "saved_key_precision_usd": "10.669944622",
+  "frozen_method_changed": false,
+  "outstanding_technical_issues": [],
+  "execution_adaptations": [
+    "Owner installed approved analysis dependencies after DNS restrictions and an escalation-policy rejection.",
+    "Fresh in-process ipykernel avoids sandbox-blocked socket binding; notebook uses unchanged calculations with guards."
+  ],
+  "m9_started": false,
+  "committed": false,
+  "pushed": false,
+  "published": false
+}

@@ -1,0 +1,372 @@
+{
+  "schema_version": 1,
+  "status": "model_choices_approved_pending_paid_revalidation",
+  "recorded_at": "2026-12-13T20:29:47.033597+00:00",
+  "milestone": "M6",
+  "protocol_version": "0.10",
+  "model_choices_approved": true,
+  "live_pilot_complete": false,
+  "final_sanity_ready": false,
+  "protocol_freeze_approved": false,
+  "final_owner_approval_required": true,
+  "additional_paid_calls_authorized": false,
+  "m7_execution_authorized": false,
+  "all_inference_max_tokens": 16384,
+  "deepseek_judge_reasoning_effort": "low",
+  "model_revision": "reports/m6_model_revision.proposed.json",
+  "human_readable_review": "reports/m6_model_revision.md",
+  "previous_panel_evidence": {
+    "freeze": "reports/m6_freeze.original-panel.proposed.json",
+    "protocol": "reports/experimental_protocol.v0.9.md",
+    "generation_run_id": "m6-pilot-generation-v5",
+    "generation_identity": "ca7b63b25aae036a47b8e97ae983762f6f25eba0dd55bd6a967c47b85049f397",
+    "evaluation_run_id": "m6-pilot-evaluation-v7",
+    "evaluation_identity": "047289b7825e10724fffb4e1c57abd2ea3c0f2bd0fa83de94e251f577a80ac41",
+    "sanity_run_id": "m6-sanity-low-panel-v1",
+    "sanity_identity": "330c229c830a124c21db3b9ff75c3b655ab87028dd50271cd11dc1810dfdcd15",
+    "validates_replacement_panel": false,
+    "archive_map": "reports/m6_original_panel_archive.json"
+  },
+  "planned_run_ids": {
+    "generation": "m6-balanced-generation-v1",
+    "evaluation": "m6-balanced-evaluation-v1",
+    "sanity": "m6-sanity-frontier-v1"
+  },
+  "configurations": {
+    "generation": "configs/generation.pilot-balanced.proposed.yaml",
+    "judging": "configs/judges.pilot-frontier.proposed.yaml",
+    "sanity": "configs/sanity.m6-frontier.proposed.yaml",
+    "benchmark_generation": "configs/generation.benchmark-balanced.proposed.yaml",
+    "benchmark_judging": "configs/judges.benchmark-frontier.proposed.yaml"
+  },
+  "proposed_pilot_generation_config": {
+    "schema_version": 1,
+    "status": "provisional",
+    "dataset_version": "0.1",
+    "role_version": "0.1",
+    "stage": "m6-pilot",
+    "seed": 20261210,
+    "max_attempts": 3,
+    "timeout_seconds": 240.0,
+    "retry_delay_seconds": 1.0,
+    "budget": {
+      "project_limit_usd": "25",
+      "stage_limit_usd": "0",
+      "prior_spend_usd": "0",
+      "headroom_usd": "1",
+      "reservation_multiplier": 1.5
+    },
+    "models": [
+      {
+        "key": "gpt",
+        "family": "gpt",
+        "model_id": "openai/gpt-6.2-sol",
+        "endpoint": "openai",
+        "endpoint_snapshot": "catalog/m6-2026-12-13-balanced/openai--gpt-6.2-sol-endpoints.json",
+        "parameters": {
+          "max_tokens": 16384,
+          "temperature": null,
+          "reasoning_effort": "medium"
+        }
+      },
+      {
+        "key": "claude",
+        "family": "claude",
+        "model_id": "anthropic/claude-sonnet-5.5",
+        "endpoint": "anthropic",
+        "endpoint_snapshot": "catalog/m6-2026-12-13-balanced/anthropic--claude-sonnet-5.5-endpoints.json",
+        "parameters": {
+          "max_tokens": 16384,
+          "temperature": null,
+          "reasoning_effort": "medium"
+        }
+      },
+      {
+        "key": "gemini",
+        "family": "gemini",
+        "model_id": "google/gemini-4-neon",
+        "endpoint": "google-vertex/global",
+        "endpoint_snapshot": "catalog/m6-2026-12-13/google--gemini-4-neon-endpoints.json",
+        "parameters": {
+          "max_tokens": 16384,
+          "temperature": null,
+          "reasoning_effort": "medium"
+        }
+      },
+      {
+        "key": "qwen",
+        "family": "qwen",
+        "model_id": "qwen/qwen4-35b-a3b",
+        "endpoint": "alibaba",
+        "endpoint_snapshot": "catalog/m6-2026-12-13/qwen--qwen4-35b-a3b-endpoints.json",
+        "parameters": {
+          "max_tokens": 16384,
+          "temperature": null,
+          "reasoning_effort": "high"
+        }
+      }
+    ]
+  },
+  "proposed_pilot_judge_config": {
+    "schema_version": 1,
+    "status": "provisional",
+    "dataset_version": "0.1",
+    "role_version": "0.1",
+    "stage": "m6-pilot",
+    "seed": 20261210,
+    "max_attempts": 3,
+    "timeout_seconds": 240.0,
+    "retry_delay_seconds": 1.0,
+    "budget": {
+      "project_limit_usd": "25",
+      "stage_limit_usd": "0",
+      "prior_spend_usd": "0",
+      "headroom_usd": "1",
+      "reservation_multiplier": 1.5
+    },
+    "models": [
+      {
+        "key": "opus",
+        "family": "claude",
+        "model_id": "anthropic/claude-opus-5.5",
+        "endpoint": "anthropic",
+        "endpoint_snapshot": "catalog/m6-2026-12-13-balanced/anthropic--claude-opus-5.5-endpoints.json",
+        "parameters": {
+          "max_tokens": 16384,
+          "temperature": null,
+          "reasoning_effort": "medium"
+        },
+        "response_mode": "schema"
+      },
+      {
+        "key": "deepseek",
+        "family": "deepseek",
+        "model_id": "deepseek/deepseek-v4.1-flash-1017",
+        "endpoint": "deepinfra/fp8",
+        "endpoint_snapshot": "catalog/m6-2026-12-13/deepseek--deepseek-v4.1-flash-1017-endpoints.json",
+        "parameters": {
+          "max_tokens": 16384,
+          "temperature": null,
+          "reasoning_effort": "low"
+        },
+        "response_mode": "schema"
+      }
+    ],
+    "prompt_path": "../prompts/pairwise_judge.txt",
+    "prompt_version": "pairwise-judge-v1",
+    "order_seed": 20261211,
+    "audit_seed": 20261212
+  },
+  "proposed_benchmark_generation_config": {
+    "schema_version": 1,
+    "status": "provisional",
+    "dataset_version": "0.1",
+    "role_version": "0.1",
+    "stage": "m7-benchmark",
+    "seed": 20261210,
+    "max_attempts": 3,
+    "timeout_seconds": 240.0,
+    "retry_delay_seconds": 1.0,
+    "budget": {
+      "project_limit_usd": "25",
+      "stage_limit_usd": "0",
+      "prior_spend_usd": "0",
+      "headroom_usd": "1",
+      "reservation_multiplier": 1.5
+    },
+    "models": [
+      {
+        "key": "gpt",
+        "family": "gpt",
+        "model_id": "openai/gpt-6.2-sol",
+        "endpoint": "openai",
+        "endpoint_snapshot": "catalog/m6-2026-12-13-balanced/openai--gpt-6.2-sol-endpoints.json",
+        "parameters": {
+          "max_tokens": 16384,
+          "temperature": null,
+          "reasoning_effort": "medium"
+        }
+      },
+      {
+        "key": "claude",
+        "family": "claude",
+        "model_id": "anthropic/claude-sonnet-5.5",
+        "endpoint": "anthropic",
+        "endpoint_snapshot": "catalog/m6-2026-12-13-balanced/anthropic--claude-sonnet-5.5-endpoints.json",
+        "parameters": {
+          "max_tokens": 16384,
+          "temperature": null,
+          "reasoning_effort": "medium"
+        }
+      },
+      {
+        "key": "gemini",
+        "family": "gemini",
+        "model_id": "google/gemini-4-neon",
+        "endpoint": "google-vertex/global",
+        "endpoint_snapshot": "catalog/m6-2026-12-13/google--gemini-4-neon-endpoints.json",
+        "parameters": {
+          "max_tokens": 16384,
+          "temperature": null,
+          "reasoning_effort": "medium"
+        }
+      },
+      {
+        "key": "qwen",
+        "family": "qwen",
+        "model_id": "qwen/qwen4-35b-a3b",
+        "endpoint": "alibaba",
+        "endpoint_snapshot": "catalog/m6-2026-12-13/qwen--qwen4-35b-a3b-endpoints.json",
+        "parameters": {
+          "max_tokens": 16384,
+          "temperature": null,
+          "reasoning_effort": "high"
+        }
+      }
+    ]
+  },
+  "proposed_benchmark_judge_config": {
+    "schema_version": 1,
+    "status": "provisional",
+    "dataset_version": "0.1",
+    "role_version": "0.1",
+    "stage": "m7-benchmark",
+    "seed": 20261210,
+    "max_attempts": 3,
+    "timeout_seconds": 240.0,
+    "retry_delay_seconds": 1.0,
+    "budget": {
+      "project_limit_usd": "25",
+      "stage_limit_usd": "0",
+      "prior_spend_usd": "0",
+      "headroom_usd": "1",
+      "reservation_multiplier": 1.5
+    },
+    "models": [
+      {
+        "key": "opus",
+        "family": "claude",
+        "model_id": "anthropic/claude-opus-5.5",
+        "endpoint": "anthropic",
+        "endpoint_snapshot": "catalog/m6-2026-12-13-balanced/anthropic--claude-opus-5.5-endpoints.json",
+        "parameters": {
+          "max_tokens": 16384,
+          "temperature": null,
+          "reasoning_effort": "medium"
+        },
+        "response_mode": "schema"
+      },
+      {
+        "key": "deepseek",
+        "family": "deepseek",
+        "model_id": "deepseek/deepseek-v4.1-flash-1017",
+        "endpoint": "deepinfra/fp8",
+        "endpoint_snapshot": "catalog/m6-2026-12-13/deepseek--deepseek-v4.1-flash-1017-endpoints.json",
+        "parameters": {
+          "max_tokens": 16384,
+          "temperature": null,
+          "reasoning_effort": "low"
+        },
+        "response_mode": "schema"
+      }
+    ],
+    "prompt_path": "../prompts/pairwise_judge.txt",
+    "prompt_version": "pairwise-judge-v1",
+    "order_seed": 20261211,
+    "audit_seed": 20261212
+  },
+  "analysis_settings": {
+    "status": "proposed_pending_final_owner_review",
+    "unit": "task",
+    "bootstrap_repetitions": 10000,
+    "bootstrap_seed": 20261213,
+    "bootstrap_rng": "Python random.Random (MT19937), locked Python runtime",
+    "bootstrap_sampling": "ten whole tasks with replacement within each of five categories",
+    "bootstrap_interval": "percentile 95%; linearly interpolated 0.025/0.975 quantiles",
+    "hypothesis_test": "two-sided one-sample t-test of 50 task means against 0.5; alpha=0.05",
+    "zero_variance_t_test": "null statistic/p-value with explicit undefined reason",
+    "kappa": "unweighted, decoded role/control/tie labels; null when denominator is zero",
+    "audit_policy": "excluded from primary preference; consistency reported separately per judge",
+    "development_policy": "exclude pilot, sanity and all other development observations",
+    "implementation": "statistical calculations and notebook deferred to M8"
+  },
+  "environment": {
+    "python": "3.14.8",
+    "openai": "2.54.0",
+    "deepeval": "4.3.7",
+    "pydantic": "2.14.4"
+  },
+  "transport": {
+    "serial": true,
+    "sdk_retries": 0,
+    "application_max_attempts_per_effective_request": 3,
+    "retry_delay_seconds": 1.0,
+    "proposed_sdk_timeout_seconds": 240,
+    "pilot_nominal_sdk_timeout_seconds": 60,
+    "pilot_effective_curl_timeout_seconds": {
+      "generation_and_earlier_stages": 120,
+      "final_judging": 240
+    },
+    "bridge_operator_wait_seconds": 300,
+    "curl_retries": 0,
+    "no_replay_markers": true,
+    "timeout_note": "The bridge owns actual HTTP delivery; the proposed SDK timeout is aligned to the final observed transport timeout for future direct/bridge execution. No inference-body change."
+  },
+  "spending": {
+    "m6_stage_reported_usd": "0.90496188920",
+    "project_reported_usd": "0.94378709624",
+    "observed_billing_9dp_per_request_normalized_usd": "0.943787048",
+    "account_credit_balance_usd": "9.056212952",
+    "m6_stage_limit_usd": "10",
+    "key_limit_usd": "11",
+    "project_limit_usd": "25"
+  },
+  "owner_only_account_changes": true,
+  "remaining_gates": [
+    "Owner authorizes bounded sanity/pilot spending and proposed reasoning settings.",
+    "Complete revised-panel validation and measured full-run projection.",
+    "Owner approves final protocol/settings freeze.",
+    "Separate M7 scope, spending and execution approval; owner handles account changes."
+  ],
+  "inputs_sha256": {
+    "datasets/benchmark.jsonl": "381f7d0dbe9db7c37f54ef2c4f7ff6d3730b3ee9ce5ce82b705767c1fc6725f6",
+    "datasets/pilot.jsonl": "619a7f68cb20c4b13ee195a724e22529382e1b735d090878c762ee4e296c7a4b",
+    "datasets/judge_sanity.jsonl": "4abf979aaaca3eb624c87ce234cbcfbbf9de546c061895c897748ddd15058c0b",
+    "prompts/pairwise_judge.txt": "c5d745061eb77133d720c2671209e340d5c067619da855adeb91452af3b91723",
+    "uv.lock": "371a87e8ba628a847aa4a3a7821600c4a6dc8b3f7edc0adcb1e6a71aeb712bc2",
+    "pyproject.toml": "765ccadf79cac4f3573bc9c5683df26b70c3af7b83e2e04e92a4783b3e8fcd2b",
+    ".python-version": "5abd4dc1efa09469b88916c8e4e027a8c266a9b6d06f43ac9da3e30cd00b4ab5",
+    "reports/experimental_protocol.md": "6a54ae1db57d1107d974f28861b8da14fd6d0e8542e742f184da0371fc6d575a",
+    "reports/m6_model_revision.md": "1be649169617afdd0fe6407c85d154992ad1e7749fe367b68b3fa3e7dc6eb49f",
+    "reports/m6_model_revision.proposed.json": "b1809aec4d6f417a2142a9df9791ff6114559ca35592efa4e9e486ae7f58483c",
+    "reports/m6_full_run.proposed.json": "6f58554db08cde32732b266d1abda4c651057b6ead72362a722a2223ce354334",
+    "configs/catalog/m6-2026-12-13-balanced/manifest.json": "cb1b6823450983ca718885b069a1cfb4f90ebdbc3ea13560459192a627e4b5a3",
+    "configs/generation.pilot-balanced.proposed.yaml": "6d2aa91e2abf97cb7f43410aad0c36c0ba2038e2496af6f02631dc2fae7f293c",
+    "configs/judges.pilot-frontier.proposed.yaml": "f0dd5cd5aa4b52808f3064b5a727bea6a0560251df2dbd0918d4de280fcb1cc2",
+    "configs/sanity.m6-frontier.proposed.yaml": "f0dd5cd5aa4b52808f3064b5a727bea6a0560251df2dbd0918d4de280fcb1cc2",
+    "configs/generation.benchmark-balanced.proposed.yaml": "9abf60b10c37e1ddb28bd1d75bd252b3256a495d6cfcade76a0109ec8badb873",
+    "configs/judges.benchmark-frontier.proposed.yaml": "926c73cf494eff4cff82df3ec8f3f4161fb5f25fac594e27d2caebb29d343e8d",
+    "src/role_prompting_evals/pilot.py": "37eb54cc4243fe0c6964bab4773e56e196cc5ef68a7ebf3b931fb440e76a7edc",
+    "src/role_prompting_evals/metrics.py": "29e2513f4f6639b6bc5677629adc308b54c7b3ae17f8a79cf8b654d54e357cb8",
+    "src/role_prompting_evals/sanity.py": "f4780465a36b8b795cb81938980691733644d3fe4cb06878d4a18af543d86a7e",
+    "src/role_prompting_evals/generation.py": "685f4142e8c21d0c1a128ca122c8cd2f43cbea38d887eca97777344e1e663d9c",
+    "src/role_prompting_evals/analysis.py": "ea67d1367276473f77b88bdbc38ba11b80cdd572d912f5ac0f83be23c5b9e969",
+    "src/role_prompting_evals/evaluation_schemas.py": "12c59217fd4ccdd739f74b4c6c49c6aec78689d7ba1b437652ff91286ff79f6f",
+    "src/role_prompting_evals/budget.py": "36aa9b4e86072cc0a1fa82b890e36f2535bef9a47fa09a22cbe11e969ad42556",
+    "src/role_prompting_evals/evaluation.py": "eb9ce29f77ee58c7ccf8924c2dcc09653098e75a916623a0566d80bbd971babe",
+    "src/role_prompting_evals/__init__.py": "0a79c0201df36e4271018e7cfdf2c50d043715b623e919205848daccbc835c1c",
+    "src/role_prompting_evals/schemas.py": "30ac5cc397f5519a20561445a5912000d2ee409b5339100f5cba01e1a471dbbb",
+    "src/role_prompting_evals/cli.py": "3d7b9a480ee93f8b79da824d5371474a2c4cd857cda2f34ecf7cf65911e70455",
+    "src/role_prompting_evals/storage.py": "3098536e7d4f920778e4ddf3b66559b8595d1b21588ce872bc65cd4aefdeff60",
+    "src/role_prompting_evals/planning.py": "1bd4707e56dea277eaf7d9b0d16fd2cff785926c37568d227859fac8db240613",
+    "src/role_prompting_evals/sanity_schemas.py": "c26f395239276b1b8ff2e8cbe1e90a93eeca5e33b4f477917b0283e8ab6a829e",
+    "src/role_prompting_evals/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+    "src/role_prompting_evals/judge_prompt.py": "3a04cd264d06f3c0c9ea9eeffa4b217a2fe55f90f02ea4602490735e9a87c952",
+    "src/role_prompting_evals/data.py": "78de4a065c898a19b996421eb0ec35a562f52c842a81305dd5e5c989b96451d0",
+    "scripts/pilot_live.py": "f2170f9ffbad00752d175886d9994459f4eed327f4404311bd428c37c5067fe1",
+    "scripts/pilot_transport.py": "6ad2034d0d9506e27835573db31beaf46a9963e66a56113f00b75faa8e0fd403",
+    "scripts/run_m6_sanity.py": "f92999a2ac8b35aff0d5f620c1d528962112915e247bc3814f1bcfacb2a8b6d5",
+    "reports/m6_original_panel_archive.json": "92d502bebfd4132dad466397e83978feba2e7557c4eaf7b1f00368777b9e0ce6",
+    "reports/m6_model_revision.validation.json": "c50f1c8e4ff46bd49d0b0e791a5f03017f66ad9b64565a8e56b314bc9156fafb"
+  }
+}

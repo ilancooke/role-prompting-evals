@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "description": "Exact original-panel freeze and its mutable input versions are preserved. Other originally bound files remain unchanged.",
+  "freeze": "reports/m6_freeze.original-panel.proposed.json",
+  "original_path_to_archived_path": {
+    "reports/experimental_protocol.md": "reports/experimental_protocol.v0.9.md",
+    "reports/m6_full_run.proposed.json": "reports/m6_full_run.original-panel.proposed.json"
+  }
+}

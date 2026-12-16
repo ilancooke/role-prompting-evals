@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "milestone": "M7",
+  "status": "owner_accepted",
+  "recorded_at": "2026-12-14T02:55:45.292351+00:00",
+  "authorization_basis": "Owner: M7 is accepted. Do not yet start M8.",
+  "completion_record": "reports/m7_completion.json",
+  "frozen_artifact": "results/frozen/m7-benchmark-evaluation-v1",
+  "inventory_sha256": "9dc7067f425e387000360997170e5cee4d7c785844bb0e5f0f48a68a249d7f75",
+  "m7_measured_usd": "9.09235078896",
+  "project_measured_usd": "10.66994483792",
+  "m8_authorized": false,
+  "m8_started": false,
+  "additional_paid_calls_authorized": false,
+  "commits_pushes_publication_authorized": false
+}

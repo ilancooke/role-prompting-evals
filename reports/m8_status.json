@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "milestone": "M8",
+  "recorded_at": "2026-12-14T13:35:06.307548+00:00",
+  "status": "owner_accepted",
+  "implementation_plan_owner_approved": true,
+  "authorization_basis": "Owner replied approved to the M8 implementation plan; subsequently installed the approved analysis dependency group.",
+  "milestone_complete": true,
+  "owner_accepted": true,
+  "protocol_version": "1.0",
+  "generation_run_id": "m7-benchmark-generation-v1",
+  "evaluation_run_id": "m7-benchmark-evaluation-v1",
+  "report": "reports/m8_analysis.md",
+  "notebook": "notebooks/experiment_results.ipynb",
+  "artifacts": "reports/m8_artifacts/artifacts.json",
+  "validation": "reports/m8_validation.json",
+  "primary_preference": 0.52625,
+  "difference_from_0_5": 0.026249999999999996,
+  "bootstrap_95": {
+    "confidence_level": 0.95,
+    "lower": 0.485,
+    "upper": 0.5675,
+    "repetitions": 10000,
+    "seed": 20261213,
+    "rng": "Python random.Random (MT19937)",
+    "method": "stratified whole-task percentile bootstrap; linear quantiles",
+    "draw_order": "sorted categories, sorted task IDs; randrange with replacement",
+    "stratum_sizes": {
+      "code_review": 10,
+      "data_analysis": 10,
+      "legal_reasoning": 10,
+      "math_tutoring": 10,
+      "software_architecture": 10
+    }
+  },
+  "exploratory_t_test": {
+    "method": "exploratory two-sided one-sample t-test",
+    "null_mean": 0.5,
+    "alpha": 0.05,
+    "task_clusters": 50,
+    "degrees_of_freedom": 49,
+    "statistic": 1.130468258575959,
+    "p_value": 0.26378211503094307,
+    "undefined_reason": null
+  },
+  "base_counts": {
+    "role": 111,
+    "control": 90,
+    "tie": 199
+  },
+  "agreement": {
+    "pairs": 200,
+    "matched": 130,
+    "exact_agreement": 0.65,
+    "judges": [
+      "deepseek",
+      "opus"
+    ],
+    "contingency": {
+      "role": {
+        "role": 34,
+        "control": 4,
+        "tie": 21
+      },
+      "control": {
+        "role": 9,
+        "control": 25,
+        "tie": 15
+      },
+      "tie": {
+        "role": 9,
+        "control": 12,
+        "tie": 71
+      }
+    },
+    "chance_agreement": 0.373025,
+    "cohens_kappa": 0.4417640256788548,
+    "undefined_reason": null
+  },
+  "audit_consistency": {
+    "deepseek": {
+      "pairs": 40,
+      "consistent": 26,
+      "fraction": 0.65,
+      "transitions": {
+        "role->control": 2,
+        "control->role": 2,
+        "tie->tie": 14,
+        "control->tie": 2,
+        "role->role": 8,
+        "role->tie": 3,
+        "control->control": 4,
+        "tie->role": 3,
+        "tie->control": 2
+      }
+    },
+    "opus": {
+      "pairs": 40,
+      "consistent": 29,
+      "fraction": 0.725,
+      "transitions": {
+        "control->control": 6,
+        "tie->role": 4,
+        "role->tie": 5,
+        "tie->tie": 16,
+        "role->role": 7,
+        "tie->control": 1,
+        "role->control": 1
+      }
+    }
+  },
+  "task_clusters": 50,
+  "pairs": 200,
+  "base_judgments": 400,
+  "audit_judgments": 80,
+  "offline_tests": 391,
+  "subtests": 36,
+  "notebook_code_cells_executed": 7,
+  "relocated_wheel_cli_and_notebook_reproduce": true,
+  "frozen_inputs_and_ledger_unchanged": true,
+  "preexisting_locked_versions_preserved": 82,
+  "m8_api_spend_usd": "0",
+  "project_spend_usd": "10.66994483792",
+  "key_precision_usd": "10.669944622",
+  "outstanding_technical_issues": [],
+  "pending": null,
+  "deviations_from_frozen_method": [],
+  "operational_adaptations": [
+    "Owner installed approved analysis dependencies after DNS restrictions and an escalation-policy rejection.",
+    "Fresh in-process ipykernel avoids sandbox-blocked socket binding; notebook uses unchanged calculations with guards."
+  ],
+  "m9_started": false,
+  "additional_paid_calls_authorized": false,
+  "account_changes_by_agent": false,
+  "committed": false,
+  "pushed": false,
+  "published": false,
+  "next_step": "M8 is owner accepted. Stop before M9. M9, paid work, account changes, commits, pushes and publication require separate authorization.",
+  "owner_accepted_at": "2026-12-16T13:36:41+00:00",
+  "acceptance_record": "reports/m8_acceptance.json",
+  "m9_authorized": false
+}

@@ -1,0 +1,42 @@
+{
+  "scheduled_requests": 24,
+  "cached_successes": 0,
+  "pending_requests": 24,
+  "maximum_additional_attempts": 72,
+  "estimated_pending_usd": "4.243327364",
+  "reserved_pending_usd": "6.3649910460",
+  "estimated_maximum_attempts_usd": "12.729982092",
+  "reserved_maximum_attempts_usd": "19.0949731380",
+  "estimate_method": "UTF-8 bytes + 256 input-token proxy; max output tokens; highest published text/cache tier",
+  "project_costs": {
+    "measured_usd": "0.94378709624",
+    "prior_spend_usd": "0",
+    "unresolved_reserved_usd": "0",
+    "accounted_usd": "0.94378709624",
+    "unknown_cost_attempts": [],
+    "pending_attempts": []
+  },
+  "stage_costs": {
+    "measured_usd": "0.90496188920",
+    "prior_spend_usd": "0",
+    "unresolved_reserved_usd": "0",
+    "accounted_usd": "0.90496188920",
+    "unknown_cost_attempts": [],
+    "pending_attempts": []
+  },
+  "budget_within_limits": false,
+  "stage_limit_usd": "0",
+  "project_limit_usd": "25",
+  "inference_calls": 0,
+  "kind": "sanity",
+  "run_id": "m6-sanity-frontier-v1",
+  "cases_per_judge": 12,
+  "judges": 2,
+  "planned_calls_before_retries": 24,
+  "acceptance": {
+    "minimum_correct": 11,
+    "denominator": 12,
+    "all_critical_required": true
+  },
+  "limitation": "Engineering readiness on twelve clear synthetic cases; not validated accuracy, human-expert agreement or proof of validity on ambiguous tasks."
+}

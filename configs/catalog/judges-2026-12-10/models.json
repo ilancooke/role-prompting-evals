@@ -1,0 +1,27 @@
+{
+  "data": [
+    {
+      "id": "anthropic/claude-sonnet-5.5",
+      "canonical_slug": "anthropic/claude-sonnet-5.5",
+      "architecture": {
+        "output_modalities": [
+          "text"
+        ]
+      }
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1017",
+      "canonical_slug": "deepseek/deepseek-v4.1-flash-1017",
+      "architecture": {
+        "output_modalities": [
+          "text"
+        ]
+      }
+    }
+  ],
+  "provenance": {
+    "scope": "Derived planning subset: retain request IDs; no immutable canonical identity was verified.",
+    "planning_only": true
+  }
+}
+

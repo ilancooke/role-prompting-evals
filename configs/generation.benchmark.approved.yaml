@@ -1,0 +1,53 @@
+# M7 execution approved separately; inference settings identical to accepted M6 freeze.
+schema_version: 1
+status: frozen
+dataset_version: '0.1'
+role_version: '0.1'
+stage: m7-benchmark
+seed: 20261210
+max_attempts: 3
+timeout_seconds: 240.0
+retry_delay_seconds: 1.0
+budget:
+  project_limit_usd: '25'
+  stage_limit_usd: '17'
+  prior_spend_usd: '0'
+  headroom_usd: '1'
+  reservation_multiplier: 1.5
+models:
+- key: gpt
+  family: gpt
+  model_id: openai/gpt-6.2-sol
+  endpoint: openai
+  endpoint_snapshot: catalog/m6-2026-12-13-balanced/openai--gpt-6.2-sol-endpoints.json
+  parameters:
+    max_tokens: 16384
+    temperature: null
+    reasoning_effort: medium
+- key: claude
+  family: claude
+  model_id: anthropic/claude-sonnet-5.5
+  endpoint: anthropic
+  endpoint_snapshot: catalog/m6-2026-12-13-balanced/anthropic--claude-sonnet-5.5-endpoints.json
+  parameters:
+    max_tokens: 16384
+    temperature: null
+    reasoning_effort: medium
+- key: gemini
+  family: gemini
+  model_id: google/gemini-4-neon
+  endpoint: google-vertex/global
+  endpoint_snapshot: catalog/m6-2026-12-13/google--gemini-4-neon-endpoints.json
+  parameters:
+    max_tokens: 16384
+    temperature: null
+    reasoning_effort: medium
+- key: qwen
+  family: qwen
+  model_id: qwen/qwen4-35b-a3b
+  endpoint: alibaba
+  endpoint_snapshot: catalog/m6-2026-12-13/qwen--qwen4-35b-a3b-endpoints.json
+  parameters:
+    max_tokens: 16384
+    temperature: null
+    reasoning_effort: high

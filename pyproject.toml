@@ -1,0 +1,37 @@
+[build-system]
+requires = ["hatchling==1.33.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "role-prompting-evals"
+version = "0.1.0"
+description = "A small, reproducible paired role-prompting experiment"
+requires-python = ">=3.14,<3.15"
+dependencies = ["openai>=2,<3", "pydantic>=2.11,<3", "PyYAML>=6,<7", "deepeval>=4.3,<5"]
+
+[project.scripts]
+role-evals = "role_prompting_evals.cli:main"
+
+[dependency-groups]
+analysis = [
+    "ipykernel>=7.4.0",
+    "matplotlib>=3.11.2",
+    "nbclient>=0.11.0",
+    "nbformat>=5.11.1",
+    "pandas>=3.1.2",
+    "scipy>=1.18.1",
+]
+dev = ["pytest>=9,<10", "httpx>=0.28,<1"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-p no:deepeval -p no:rerunfailures -p no:xdist -p no:asyncio -p no:repeat"
+filterwarnings = ["ignore:'asyncio.iscoroutinefunction' is deprecated.*:DeprecationWarning:deepeval.tracing.tracing"]
+
+[tool.uv]
+build-constraint-dependencies = [
+  "editables==0.6", "packaging==26.4", "pathspec==1.1.1", "pluggy==1.7.0",
+  "tomlkit==0.15.3", "trove-classifiers==2026.9.21.13",
+]
+

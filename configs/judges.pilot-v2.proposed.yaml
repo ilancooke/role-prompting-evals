@@ -1,0 +1,42 @@
+# Proposed common 16384 ceiling for both judges, after DeepSeek truncation at 4096.
+# Same model IDs, endpoints, prompt, schema and $10 combined stage cap.
+schema_version: 1
+status: provisional
+dataset_version: '0.1'
+role_version: '0.1'
+stage: m6-pilot
+seed: 20261210
+max_attempts: 3
+timeout_seconds: 60.0
+retry_delay_seconds: 1.0
+budget:
+  project_limit_usd: '25'
+  stage_limit_usd: '10'
+  prior_spend_usd: '0'
+  headroom_usd: '1'
+  reservation_multiplier: 1.5
+models:
+- key: sonnet
+  family: claude
+  model_id: anthropic/claude-sonnet-5.5
+  endpoint: anthropic
+  endpoint_snapshot: catalog/m6-2026-12-13/anthropic--claude-sonnet-5.5-endpoints.json
+  parameters:
+    max_tokens: 16384
+    temperature: null
+    reasoning_effort: null
+  response_mode: schema
+- key: deepseek
+  family: deepseek
+  model_id: deepseek/deepseek-v4.1-flash-1017
+  endpoint: deepinfra/fp8
+  endpoint_snapshot: catalog/m6-2026-12-13/deepseek--deepseek-v4.1-flash-1017-endpoints.json
+  parameters:
+    max_tokens: 16384
+    temperature: null
+    reasoning_effort: null
+  response_mode: schema
+prompt_path: ../prompts/pairwise_judge.txt
+prompt_version: pairwise-judge-v1
+order_seed: 20261211
+audit_seed: 20261212

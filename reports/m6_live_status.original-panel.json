@@ -1,0 +1,223 @@
+{
+  "recorded_at": "2026-12-13T14:58:35.241728+00:00",
+  "status": "pilot_complete_ready_for_owner_review",
+  "generation_run_id": "m6-pilot-generation-v5",
+  "evaluation_run_id": "m6-pilot-evaluation-v7",
+  "final_sanity_run_id": "m6-sanity-low-panel-v1",
+  "complete": true,
+  "task_clusters": 5,
+  "generation_responses": 40,
+  "pairs": 20,
+  "base_judgments": 40,
+  "audit_judgments": 8,
+  "final_sanity_pass_counts": {
+    "sonnet": {
+      "correct": 12,
+      "critical_correct": 7
+    },
+    "deepseek": {
+      "correct": 12,
+      "critical_correct": 7
+    }
+  },
+  "zero_call_generation_resume": true,
+  "zero_call_judgment_resume": true,
+  "zero_call_final_sanity_resume": true,
+  "final_cohort_cost_usd": "0.56409932936",
+  "m6_stage_cost_usd": "0.90496188920",
+  "project_cost_usd": "0.94378709624",
+  "unknown_cost_attempts": [],
+  "pending_attempts": [],
+  "m6_network_attempts": 182,
+  "m6_started_reservations": 183,
+  "operator_cancelled_before_dispatch": 1,
+  "m6_truncated_network_responses": 5,
+  "all_old_runs_preserved": true,
+  "runs": {
+    "m5-sanity-v1": {
+      "starts": 3,
+      "terminal_results": 3,
+      "successes": 2,
+      "truncations": 0,
+      "cost_usd": "0.005738"
+    },
+    "m5-sanity-v2-deepinfra": {
+      "starts": 24,
+      "terminal_results": 24,
+      "successes": 24,
+      "truncations": 0,
+      "cost_usd": "0.03308720704"
+    },
+    "m6-pilot-generation-v1": {
+      "starts": 1,
+      "terminal_results": 1,
+      "successes": 0,
+      "truncations": 1,
+      "cost_usd": "0.0020646"
+    },
+    "m6-pilot-generation-v2": {
+      "starts": 5,
+      "terminal_results": 5,
+      "successes": 4,
+      "truncations": 1,
+      "cost_usd": "0.02513100"
+    },
+    "m6-pilot-generation-v3": {
+      "starts": 29,
+      "terminal_results": 29,
+      "successes": 28,
+      "truncations": 1,
+      "cost_usd": "0.17321590"
+    },
+    "m6-pilot-generation-v4": {
+      "starts": 6,
+      "terminal_results": 5,
+      "successes": 5,
+      "truncations": 0,
+      "cost_usd": "0.088851"
+    },
+    "m6-pilot-generation-v5": {
+      "starts": 20,
+      "terminal_results": 20,
+      "successes": 20,
+      "truncations": 0,
+      "cost_usd": "0.21553306"
+    },
+    "m6-pilot-evaluation-v5": {
+      "starts": 17,
+      "terminal_results": 17,
+      "successes": 16,
+      "truncations": 1,
+      "cost_usd": "0.07594242512"
+    },
+    "m6-sanity-final-panel-v1": {
+      "starts": 24,
+      "terminal_results": 24,
+      "successes": 24,
+      "truncations": 0,
+      "cost_usd": "0.03276316568"
+    },
+    "m6-pilot-evaluation-v6": {
+      "starts": 17,
+      "terminal_results": 17,
+      "successes": 16,
+      "truncations": 1,
+      "cost_usd": "0.08233128600"
+    },
+    "m6-sanity-low-panel-v1": {
+      "starts": 24,
+      "terminal_results": 24,
+      "successes": 24,
+      "truncations": 0,
+      "cost_usd": "0.03297838304"
+    },
+    "m6-pilot-evaluation-v7": {
+      "starts": 40,
+      "terminal_results": 40,
+      "successes": 40,
+      "truncations": 0,
+      "cost_usd": "0.17615106936"
+    }
+  },
+  "analysis": {
+    "kind": "pilot",
+    "run_id": "m6-pilot-evaluation-v7",
+    "source_run_id": "m6-pilot-generation-v5",
+    "complete": true,
+    "task_clusters": 5,
+    "pairs": 20,
+    "accounting_complete": true,
+    "base_judgments": 40,
+    "audit_judgments": 8,
+    "primary_preference": 0.5625,
+    "difference_from_0_5": 0.0625,
+    "task_scores": {
+      "pilot_code_review_001": 0.5,
+      "pilot_data_analysis_001": 0.6875,
+      "pilot_legal_reasoning_001": 0.5625,
+      "pilot_math_tutoring_001": 0.625,
+      "pilot_software_architecture_001": 0.4375
+    },
+    "judges": {
+      "deepseek": {
+        "base_denominator": 20,
+        "counts": {
+          "role": 5,
+          "control": 3,
+          "tie": 12
+        },
+        "preference": 0.55
+      },
+      "sonnet": {
+        "base_denominator": 20,
+        "counts": {
+          "role": 9,
+          "control": 6,
+          "tie": 5
+        },
+        "preference": 0.575
+      }
+    },
+    "audit_consistency": {
+      "deepseek": {
+        "pairs": 4,
+        "consistent": 4,
+        "fraction": 1.0,
+        "transitions": {
+          "role->role": 1,
+          "tie->tie": 2,
+          "control->control": 1
+        }
+      },
+      "sonnet": {
+        "pairs": 4,
+        "consistent": 3,
+        "fraction": 0.75,
+        "transitions": {
+          "role->role": 1,
+          "tie->tie": 1,
+          "control->control": 1,
+          "role->tie": 1
+        }
+      }
+    },
+    "inference_calls": 0,
+    "statistical_reporting": "Deferred to M8; pilot/development outputs are not benchmark findings."
+  },
+  "inter_judge_agreement": {
+    "pairs": 20,
+    "agreeing_pairs": 13,
+    "fraction": 0.65,
+    "labels": "decoded role/control/tie; agreement is not validity"
+  },
+  "full_run_projection": {
+    "benchmark_sha256": "381f7d0dbe9db7c37f54ef2c4f7ff6d3730b3ee9ce5ce82b705767c1fc6725f6",
+    "generation_requests": 400,
+    "base_judgments": 400,
+    "audit_judgments": 80,
+    "planned_calls": 880,
+    "first_pass_usd": "7.752212251293",
+    "components_usd": {
+      "generation/claude": "0.624307344642",
+      "generation/gemini": "2.933245021154",
+      "generation/gpt": "0.055844341409",
+      "generation/qwen": "0.067171870179",
+      "judging/deepseek": "0.204758080937",
+      "judging/sonnet": "3.866885592972"
+    },
+    "maximum_observed_output_scenario_usd": "18.239494364822",
+    "retry_contingency_fraction": "0.25",
+    "with_contingency_usd": "22.79936795602750",
+    "three_attempt_scenario_usd": "54.718483094466",
+    "project_spent_including_pilot_usd": "0.94378709624",
+    "projected_cumulative_usd": "23.74315505226750",
+    "headroom_usd": "1",
+    "fits_project_with_headroom": true,
+    "method": "Category/model/condition pilot output and input-token/UTF-8-byte ratios applied to all benchmark prompts; judge inputs reuse corresponding pilot candidate texts; highest catalog text/cache/reasoning prices; no assumed cache discounts; audit weight 1.2.",
+    "limitations": "One task per category, unknown benchmark answer lengths and changing reasoning usage; maximum observed outputs and 25% contingency are scenarios, not confidence intervals or guaranteed bounds. Full-run authorization remains required."
+  },
+  "protocol_frozen": false,
+  "final_owner_review_pending": true,
+  "m7_authorized": false,
+  "account_changes_owner_only": true
+}

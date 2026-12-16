@@ -1,0 +1,111 @@
+{
+  "kind": "pilot",
+  "generation_requests": 40,
+  "pairs": 20,
+  "base_judgments": 40,
+  "audit_pairs": 4,
+  "audit_judgments": 8,
+  "planned_calls_before_retries": 88,
+  "generation": {
+    "scheduled_requests": 40,
+    "cached_successes": 0,
+    "pending_requests": 40,
+    "maximum_additional_attempts": 120,
+    "estimated_pending_usd": "1.099969825",
+    "reserved_pending_usd": "1.6499547375",
+    "estimated_maximum_attempts_usd": "3.299909475",
+    "reserved_maximum_attempts_usd": "4.9498642125",
+    "estimate_method": "UTF-8 bytes + 256 input-token proxy; max output tokens; highest published text/cache tier",
+    "project_costs": {
+      "measured_usd": "0.04088980704",
+      "prior_spend_usd": "0",
+      "unresolved_reserved_usd": "0",
+      "accounted_usd": "0.04088980704",
+      "unknown_cost_attempts": [],
+      "pending_attempts": []
+    },
+    "stage_costs": {
+      "measured_usd": "0.0020646",
+      "prior_spend_usd": "0",
+      "unresolved_reserved_usd": "0",
+      "accounted_usd": "0.0020646",
+      "unknown_cost_attempts": [],
+      "pending_attempts": []
+    },
+    "budget_within_limits": true,
+    "stage_limit_usd": "10",
+    "project_limit_usd": "25",
+    "inference_calls": 0
+  },
+  "judging": {
+    "scheduled_requests": 48,
+    "cached_successes": 0,
+    "pending_requests": 48,
+    "maximum_additional_attempts": 144,
+    "estimated_pending_usd": "6.957048240",
+    "reserved_pending_usd": "10.4355723600",
+    "estimated_maximum_attempts_usd": "20.871144720",
+    "reserved_maximum_attempts_usd": "31.3067170800",
+    "estimate_method": "UTF-8 bytes + 256 input-token proxy; max output tokens; highest published text/cache tier",
+    "project_costs": {
+      "measured_usd": "0.04088980704",
+      "prior_spend_usd": "0",
+      "unresolved_reserved_usd": "0",
+      "accounted_usd": "0.04088980704",
+      "unknown_cost_attempts": [],
+      "pending_attempts": []
+    },
+    "stage_costs": {
+      "measured_usd": "0.0020646",
+      "prior_spend_usd": "0",
+      "unresolved_reserved_usd": "0",
+      "accounted_usd": "0.0020646",
+      "unknown_cost_attempts": [],
+      "pending_attempts": []
+    },
+    "budget_within_limits": true,
+    "stage_limit_usd": "10",
+    "project_limit_usd": "25",
+    "inference_calls": 0
+  },
+  "judging_estimate_method": "Cold assumption: each candidate uses its full output limit at 4 UTF-8 bytes/token; input byte proxy plus 256, maximum judge output. Not a guaranteed size/billing bound. Replan with --generation-run-id before judging.",
+  "combined": {
+    "estimated_pending_usd": "8.057018065",
+    "reserved_pending_usd": "12.0855270975",
+    "estimated_maximum_attempts_usd": "24.171054195",
+    "reserved_maximum_attempts_usd": "36.2565812925"
+  },
+  "shared_stage": "m6-pilot",
+  "proposed_stage_limit_usd": "16",
+  "proposed_key_total_limit_usd": "17",
+  "proposal_method": "shared stage spend + 1.25 times pending 1.5x reservations, rounded up to dollars",
+  "proposal_fits_project_with_headroom": true,
+  "all_attempt_reservations_fit_project": false,
+  "catalog_sources": [
+    {
+      "path": "configs/catalog/m6-2026-12-13/manifest.json",
+      "sha256": "83a3f9636da59c8aed90be166b402a98281eebedffe2b2f13922b9d4d75b6044",
+      "retrieved_at": "2026-12-13T13:32:02.884553+00:00"
+    },
+    {
+      "path": "configs/catalog/m6-2026-12-13/manifest.json",
+      "sha256": "83a3f9636da59c8aed90be166b402a98281eebedffe2b2f13922b9d4d75b6044",
+      "retrieved_at": "2026-12-13T13:32:02.884553+00:00"
+    }
+  ],
+  "metadata_refresh_required_before_live": true,
+  "paid_execution_authorized": false,
+  "inference_calls": 0,
+  "recovery_proposal": {
+    "approved": false,
+    "existing_combined_stage_cap_usd": "10",
+    "cap_increase_requested": false,
+    "change": "Claude Haiku max_tokens 4096 -> 16384, identical for control and role",
+    "proposed_generation_run_id": "m6-pilot-generation-v2",
+    "proposed_evaluation_run_id": "m6-pilot-evaluation-v2",
+    "same_model_endpoint_reasoning_prompt_dataset": true,
+    "earlier_failed_attempt_preserved": true,
+    "settings_change_requires_owner_review": true,
+    "proposal_note": "The generic planner limit suggestions are estimates, not requests to raise the approved $10 stage/$11 key caps. Exact saved candidates will refine judging before dispatch."
+  }
+}

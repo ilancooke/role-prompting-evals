@@ -1,0 +1,19 @@
+{
+  "recorded_at": "2026-12-13T20:31:25.563482+00:00",
+  "status": "offline_preparation_passed_paid_revalidation_pending",
+  "offline_tests": 326,
+  "subtests": 36,
+  "artifact_and_link_checks": 226,
+  "new_inference_calls": 0,
+  "new_sanity_calls": 0,
+  "new_paid_run_manifests": 0,
+  "project_accounted_usd": "0.94378709624",
+  "generation_cache_hits": 20,
+  "judgment_cache_hits": 12,
+  "proposed_new_calls": 80,
+  "all_revised_allowances_zero": true,
+  "original_freeze_input_versions_verified": true,
+  "dataset_prompt_source_dependency_hashes_unchanged": true,
+  "m7_authorized": false,
+  "account_settings_changed": false
+}

@@ -1,0 +1,38 @@
+# Owner approved DeepInfra hosting and a full M5 suite under the existing $3.25 cumulative cap.
+# deepinfra/fp8 advertises FP8 quantization; retain this endpoint for the whole suite.
+schema_version: 1
+status: provisional
+dataset_version: "0.1"
+role_version: "0.1"
+stage: sanity-development
+seed: 20261210
+order_seed: 20261211
+audit_seed: 20261212
+prompt_version: pairwise-judge-v1
+prompt_path: ../prompts/pairwise_judge.txt
+max_attempts: 3
+timeout_seconds: 60.0
+retry_delay_seconds: 1.0
+budget:
+  project_limit_usd: "25"
+  stage_limit_usd: "3.25"
+  prior_spend_usd: "0"
+  headroom_usd: "1"
+  reservation_multiplier: 1.5
+models:
+  - key: sonnet
+    family: claude
+    model_id: anthropic/claude-sonnet-5.5
+    endpoint: anthropic
+    endpoint_snapshot: catalog/judges-deepinfra-2026-12-12/anthropic--claude-sonnet-5.5-endpoints.json
+    response_mode: schema
+    parameters:
+      max_tokens: 4096
+  - key: deepseek
+    family: deepseek
+    model_id: deepseek/deepseek-v4.1-flash-1017
+    endpoint: deepinfra/fp8
+    endpoint_snapshot: catalog/judges-deepinfra-2026-12-12/deepseek--deepseek-v4.1-flash-1017-endpoints.json
+    response_mode: schema
+    parameters:
+      max_tokens: 4096

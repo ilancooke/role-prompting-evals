@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-12-13T20:50:49.613849+00:00",
+  "milestone": "M6",
+  "status": "revised_panel_complete_ready_for_final_owner_review",
+  "run_ids": {
+    "generation": "m6-balanced-generation-v1",
+    "evaluation": "m6-balanced-evaluation-v1",
+    "sanity": "m6-sanity-frontier-v1"
+  },
+  "run_identities": {
+    "generation": "db8239f093954f8221e6c45d83bcd93fa44942102f8cded8f083c55de0d51ae0",
+    "evaluation": "3352260fe81b9eca39aabb511fc618be1e5a64866400710ee9bc5f8dd7fa4fb8",
+    "sanity": "d478c9426567c09735a813fc0fb2c078465d938fc1040274d5df3d8fd803c147"
+  },
+  "generation_cohort": 40,
+  "pairs": 20,
+  "base_judgments": 40,
+  "audit_judgments": 8,
+  "new_calls": 80,
+  "new_call_breakdown": {
+    "sanity": 24,
+    "generation": 20,
+    "evaluation": 36
+  },
+  "cache_reuse": {
+    "generation": 20,
+    "evaluation": 12
+  },
+  "sanity_pass_counts": {
+    "opus": {
+      "correct": 12,
+      "denominator": 12,
+      "critical_correct": 7,
+      "critical_denominator": 7,
+      "ready": true
+    },
+    "deepseek": {
+      "correct": 12,
+      "denominator": 12,
+      "critical_correct": 7,
+      "critical_denominator": 7,
+      "ready": true
+    }
+  },
+  "run_response_cost_usd": {
+    "generation": "0.120828",
+    "evaluation": "0.45155787768",
+    "sanity": "0.06142107504"
+  },
+  "revision_spending_usd": "0.63380695272",
+  "approved_additional_limit_usd": "3",
+  "m6_total_spending_usd": "1.53876884192",
+  "project_total_spending_usd": "1.57759404896",
+  "cohort_response_cost_usd": "0.88125135536",
+  "unknown_billing": false,
+  "pending_attempts": false,
+  "billing": {
+    "reported_response_cost_usd": "1.57759404896",
+    "account_usage_usd": "1.577593986",
+    "sum_per_request_truncated_to_9dp_usd": "1.577593986",
+    "difference_usd": "-6.296E-8",
+    "key_limit": 11,
+    "key_reset": null,
+    "account_credit_available_usd": "8.422406014",
+    "new_response_cost_usd": "0.63380695272",
+    "new_calls": 80,
+    "pending_attempts": [],
+    "unknown_billing": [],
+    "account_changes_performed": false
+  },
+  "judge_agreement": {
+    "pairs": 20,
+    "agreeing_pairs": 16,
+    "fraction": 0.8,
+    "labels": "decoded role/control/tie; agreement is not validity"
+  },
+  "audit_consistency": {
+    "deepseek": {
+      "pairs": 4,
+      "consistent": 4,
+      "fraction": 1.0,
+      "transitions": {
+        "role->role": 2,
+        "tie->tie": 2
+      }
+    },
+    "opus": {
+      "pairs": 4,
+      "consistent": 3,
+      "fraction": 0.75,
+      "transitions": {
+        "role->tie": 1,
+        "role->role": 1,
+        "tie->tie": 2
+      }
+    }
+  },
+  "pilot_only_preference": 0.725,
+  "observed_benchmark_projection": {
+    "benchmark_sha256": "381f7d0dbe9db7c37f54ef2c4f7ff6d3730b3ee9ce5ce82b705767c1fc6725f6",
+    "generation_requests": 400,
+    "base_judgments": 400,
+    "audit_judgments": 80,
+    "planned_calls": 880,
+    "first_pass_usd": "11.991611700645",
+    "components_usd": {
+      "generation/claude": "0.985129378566",
+      "generation/gemini": "2.933245021154",
+      "generation/gpt": "0.413836828178",
+      "generation/qwen": "0.067171870179",
+      "judging/deepseek": "0.184749377097",
+      "judging/opus": "7.407479225471"
+    },
+    "maximum_observed_output_scenario_usd": "21.433744722173",
+    "retry_contingency_fraction": "0.25",
+    "with_contingency_usd": "26.79218090271625",
+    "three_attempt_scenario_usd": "64.301234166519",
+    "project_spent_including_pilot_usd": "1.57759404896",
+    "projected_cumulative_usd": "28.36977495167625",
+    "headroom_usd": "1",
+    "fits_project_with_headroom": false,
+    "method": "Category/model/condition pilot output and input-token/UTF-8-byte ratios applied to all benchmark prompts; judge inputs reuse corresponding pilot candidate texts; highest catalog text/cache/reasoning prices; no assumed cache discounts; audit weight 1.2.",
+    "limitations": "One task per category, unknown benchmark answer lengths and changing reasoning usage; maximum observed outputs and 25% contingency are scenarios, not confidence intervals or guaranteed bounds. Full-run authorization remains required."
+  },
+  "central_benchmark_with_25pct_contingency_usd": "14.98951462580625",
+  "cold_generation_maximum_capacity_estimate_usd": "67.039732450",
+  "zero_call_resumes": true,
+  "operational_retries": 0,
+  "truncations": 0,
+  "offline_tests": 326,
+  "subtests": 36,
+  "packaged_reproduction_passed": true,
+  "protocol_frozen": false,
+  "m7_started": false,
+  "m7_authorized": false,
+  "additional_paid_calls_authorized": false,
+  "account_changes_performed": false,
+  "commits_pushes_publication_performed": false
+}

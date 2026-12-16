@@ -1,0 +1,39 @@
+# Owner approved the combined $10 M6 pilot cap on 2026-12-13.
+# The owner must set the existing key total limit to $11 before live preflight.
+# Fresh complete metadata: configs/catalog/m6-2026-12-13/.
+schema_version: 1
+status: provisional
+dataset_version: "0.1"
+role_version: "0.1"
+stage: m6-pilot
+seed: 20261210
+order_seed: 20261211
+audit_seed: 20261212
+prompt_version: pairwise-judge-v1
+prompt_path: ../prompts/pairwise_judge.txt
+max_attempts: 3
+timeout_seconds: 60.0
+retry_delay_seconds: 1.0
+budget:
+  project_limit_usd: "25"
+  stage_limit_usd: "10"
+  prior_spend_usd: "0"
+  headroom_usd: "1"
+  reservation_multiplier: 1.5
+models:
+  - key: sonnet
+    family: claude
+    model_id: anthropic/claude-sonnet-5.5
+    endpoint: anthropic
+    endpoint_snapshot: catalog/m6-2026-12-13/anthropic--claude-sonnet-5.5-endpoints.json
+    response_mode: schema
+    parameters:
+      max_tokens: 4096
+  - key: deepseek
+    family: deepseek
+    model_id: deepseek/deepseek-v4.1-flash-1017
+    endpoint: deepinfra/fp8
+    endpoint_snapshot: catalog/m6-2026-12-13/deepseek--deepseek-v4.1-flash-1017-endpoints.json
+    response_mode: schema
+    parameters:
+      max_tokens: 4096

@@ -1,0 +1,28 @@
+{
+  "retrieved_at": "2026-12-10T23:43:50.073991+00:00",
+  "inference_calls": 0,
+  "files": {
+    "gpt-endpoints.json": {
+      "url": "https://openrouter.ai/api/v1/models/openai/gpt-6-luna/endpoints",
+      "sha256": "a0da52da8e92b8ecd018ccbad223490f8c0f65a76648092818cd856993d49ec7"
+    },
+    "haiku-endpoints.json": {
+      "url": "https://openrouter.ai/api/v1/models/anthropic/claude-haiku-5.5/endpoints",
+      "sha256": "043da5806420830c8910e559114d2713050545fa3484a93d63cec52624d31e2a"
+    },
+    "gemini-endpoints.json": {
+      "url": "https://openrouter.ai/api/v1/models/google/gemini-4-neon/endpoints",
+      "sha256": "4b6899ccd21b8a70f31c55e5bb4202d182a858d7d2e6d0203e61f8d1889fddf9"
+    },
+    "qwen-endpoints.json": {
+      "url": "https://openrouter.ai/api/v1/models/qwen/qwen4-35b-a3b/endpoints",
+      "sha256": "10e9a0db0601bc567c6d12fe834f31fdc78de022e286531c272f77316da23ad8"
+    },
+    "models.json": {
+      "url": "https://openrouter.ai/api/v1/models",
+      "sha256": "635e1bd0a20033bb072341ae2ae8c823fcdd1c8c984af5dba3c398067bc3c957",
+      "source_sha256": "34b1584c46d76487036704ed43be1ed68d3520fecb1f9d146cf3aa1383eca05b",
+      "transformation": "Retain only the four provisional generation model records; preserve each record unchanged."
+    }
+  }
+}

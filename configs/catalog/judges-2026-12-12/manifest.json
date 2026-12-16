@@ -1,0 +1,20 @@
+{
+  "retrieved_at": "2026-12-13T00:47:41.434799+00:00",
+  "inference_calls": 0,
+  "files": {
+    "models.json": {
+      "url": "https://openrouter.ai/api/v1/models",
+      "source_sha256": "caeb9cf16b6653975e5c086be6ba8811c83ef1a7a8415022be04aacf9b707b6d",
+      "transformation": "Retain only requested model records; preserve each record unchanged.",
+      "sha256": "205cf514bd5198d530bdb2ceaa8b11618739603589885355af6c94af36268227"
+    },
+    "anthropic--claude-sonnet-5.5-endpoints.json": {
+      "url": "https://openrouter.ai/api/v1/models/anthropic/claude-sonnet-5.5/endpoints",
+      "sha256": "17fbf79833c055a3af3548f0d4622e2951fede7ac291f36ffefdb6107799b933"
+    },
+    "deepseek--deepseek-v4.1-flash-1017-endpoints.json": {
+      "url": "https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash-1017/endpoints",
+      "sha256": "2507687d030c761a3fa624920cff78e4e314d3ded5cf8d3f3d6ab566595fd97d"
+    }
+  }
+}

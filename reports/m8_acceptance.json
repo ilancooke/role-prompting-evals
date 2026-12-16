@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "milestone": "M8",
+  "status": "owner_accepted",
+  "recorded_at": "2026-12-16T13:36:41+00:00",
+  "authorization_basis": "Owner explicitly stated: M8 is accepted.",
+  "status_record": "reports/m8_status.json",
+  "analysis_report": "reports/m8_analysis.md",
+  "validation_record": "reports/m8_validation.json",
+  "validation_sha256": "b0004f554f94dc568e09e56d9ecaf412f2bc9fa766719c327dfa4058b6726ec6",
+  "artifact_inventory": "reports/m8_artifacts/artifacts.json",
+  "artifact_inventory_sha256": "fe799aaca0e49eee6eb52184e14ed3b9ed03291ffc1fae89ed74cefcad198ec4",
+  "frozen_artifact": "results/frozen/m7-benchmark-evaluation-v1",
+  "inventory_sha256": "9dc7067f425e387000360997170e5cee4d7c785844bb0e5f0f48a68a249d7f75",
+  "m8_api_spend_usd": "0",
+  "project_measured_usd": "10.66994483792",
+  "m9_authorized": false,
+  "m9_started": false,
+  "additional_paid_calls_authorized": false,
+  "account_changes_authorized": false,
+  "commits_pushes_publication_authorized": false
+}

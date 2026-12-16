@@ -1,0 +1,10 @@
+judge_1_label,judge_2_label,pairs
+role,role,34
+role,control,4
+role,tie,21
+control,role,9
+control,control,25
+control,tie,15
+tie,role,9
+tie,control,12
+tie,tie,71

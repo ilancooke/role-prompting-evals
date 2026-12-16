@@ -1,0 +1,109 @@
+{
+  "kind": "pilot",
+  "generation_requests": 40,
+  "pairs": 20,
+  "base_judgments": 40,
+  "audit_pairs": 4,
+  "audit_judgments": 8,
+  "planned_calls_before_retries": 88,
+  "generation": {
+    "scheduled_requests": 40,
+    "cached_successes": 20,
+    "pending_requests": 20,
+    "maximum_additional_attempts": 60,
+    "estimated_pending_usd": "4.159477",
+    "reserved_pending_usd": "6.2392155",
+    "estimated_maximum_attempts_usd": "12.478431",
+    "reserved_maximum_attempts_usd": "18.7176465",
+    "estimate_method": "UTF-8 bytes + 256 input-token proxy; max output tokens; highest published text/cache tier",
+    "project_costs": {
+      "measured_usd": "0.94378709624",
+      "prior_spend_usd": "0",
+      "unresolved_reserved_usd": "0",
+      "accounted_usd": "0.94378709624",
+      "unknown_cost_attempts": [],
+      "pending_attempts": []
+    },
+    "stage_costs": {
+      "measured_usd": "0.90496188920",
+      "prior_spend_usd": "0",
+      "unresolved_reserved_usd": "0",
+      "accounted_usd": "0.90496188920",
+      "unknown_cost_attempts": [],
+      "pending_attempts": []
+    },
+    "budget_within_limits": false,
+    "stage_limit_usd": "0",
+    "project_limit_usd": "25",
+    "inference_calls": 0
+  },
+  "judging": {
+    "scheduled_requests": 48,
+    "cached_successes": 0,
+    "pending_requests": 48,
+    "maximum_additional_attempts": 144,
+    "estimated_pending_usd": "34.062373776",
+    "reserved_pending_usd": "51.0935606640",
+    "estimated_maximum_attempts_usd": "102.187121328",
+    "reserved_maximum_attempts_usd": "153.2806819920",
+    "estimate_method": "UTF-8 bytes + 256 input-token proxy; max output tokens; highest published text/cache tier",
+    "project_costs": {
+      "measured_usd": "0.94378709624",
+      "prior_spend_usd": "0",
+      "unresolved_reserved_usd": "0",
+      "accounted_usd": "0.94378709624",
+      "unknown_cost_attempts": [],
+      "pending_attempts": []
+    },
+    "stage_costs": {
+      "measured_usd": "0.90496188920",
+      "prior_spend_usd": "0",
+      "unresolved_reserved_usd": "0",
+      "accounted_usd": "0.90496188920",
+      "unknown_cost_attempts": [],
+      "pending_attempts": []
+    },
+    "budget_within_limits": false,
+    "stage_limit_usd": "0",
+    "project_limit_usd": "25",
+    "inference_calls": 0
+  },
+  "judging_estimate_method": "Cold assumption: each candidate uses its full output limit at 4 UTF-8 bytes/token; input byte proxy plus 256, maximum judge output. Not a guaranteed size/billing bound. Replan with --generation-run-id before judging.",
+  "combined": {
+    "estimated_pending_usd": "38.221850776",
+    "reserved_pending_usd": "57.3327761640",
+    "estimated_maximum_attempts_usd": "114.665552328",
+    "reserved_maximum_attempts_usd": "171.9983284920"
+  },
+  "shared_stage": "m6-pilot",
+  "proposed_stage_limit_usd": "73",
+  "proposed_key_total_limit_usd": "74",
+  "proposal_method": "shared stage spend + 1.25 times pending 1.5x reservations, rounded up to dollars",
+  "proposal_fits_project_with_headroom": false,
+  "all_attempt_reservations_fit_project": false,
+  "catalog_sources": [
+    {
+      "path": "configs/catalog/m6-2026-12-13/manifest.json",
+      "sha256": "83a3f9636da59c8aed90be166b402a98281eebedffe2b2f13922b9d4d75b6044",
+      "retrieved_at": "2026-12-13T13:32:02.884553+00:00"
+    },
+    {
+      "path": "configs/catalog/m6-2026-12-13-balanced/manifest.json",
+      "sha256": "cb1b6823450983ca718885b069a1cfb4f90ebdbc3ea13560459192a627e4b5a3",
+      "retrieved_at": "2026-12-13T20:26:52.819303+00:00"
+    },
+    {
+      "path": "configs/catalog/m6-2026-12-13/manifest.json",
+      "sha256": "83a3f9636da59c8aed90be166b402a98281eebedffe2b2f13922b9d4d75b6044",
+      "retrieved_at": "2026-12-13T13:32:02.884553+00:00"
+    },
+    {
+      "path": "configs/catalog/m6-2026-12-13-balanced/manifest.json",
+      "sha256": "cb1b6823450983ca718885b069a1cfb4f90ebdbc3ea13560459192a627e4b5a3",
+      "retrieved_at": "2026-12-13T20:26:52.819303+00:00"
+    }
+  ],
+  "metadata_refresh_required_before_live": true,
+  "paid_execution_authorized": false,
+  "inference_calls": 0
+}

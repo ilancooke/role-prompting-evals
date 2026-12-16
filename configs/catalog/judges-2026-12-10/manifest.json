@@ -1,0 +1,24 @@
+{
+  "retrieved_at": "2026-12-11T02:10:31.906743+00:00",
+  "inference_calls": 0,
+  "planning_only": true,
+  "note": "Web-extracted planning metadata. DeepSeek endpoint API body was unavailable through the restricted reader; model-level capability and direct-provider pricing evidence is preserved. Replace with complete API snapshots before any live judging. Canonical returned identities remain unverified.",
+  "files": {
+    "sonnet-endpoints.json": {
+      "sha256": "ac825ca14ae27b7dece3a9663e4e50bd861ff0b6ea6054786432918f4bdd6dd4",
+      "url": "https://openrouter.ai/api/v1/models/anthropic/claude-sonnet-5.5/endpoints"
+    },
+    "models.json": {
+      "sha256": "b58ce112224666feff76a986caba6442c74bee0cf8cd0ad9897b704a107f1de7",
+      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017"
+    },
+    "deepseek-source.txt": {
+      "sha256": "40b0ff37d189982da49b6d5317b56e2349221f7a8ed6a1612f876a84857f055f",
+      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017"
+    },
+    "deepseek-endpoints.json": {
+      "sha256": "dbe1c9e60cdae669fe8fde1044da545133e83a0fcaae6aa218468ef76cd2fa41",
+      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017"
+    }
+  }
+}

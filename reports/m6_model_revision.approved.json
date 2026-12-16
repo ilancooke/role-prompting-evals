@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-12-13T20:34:25.552167+00:00",
+  "status": "approved_collection_complete_no_further_paid_calls",
+  "authorization_basis": "Owner replied approved to the $3/80-new-call M6 sanity and pilot revalidation request.",
+  "additional_spend_limit_usd": "3",
+  "project_cost_baseline_usd": "0.94378709624",
+  "m6_stage_cost_baseline_usd": "0.90496188920",
+  "cumulative_m6_stage_limit_usd": "3.90496188920",
+  "maximum_approved_new_first_pass_calls": 80,
+  "includes_operational_retries": true,
+  "approved_settings": {
+    "max_tokens": 16384,
+    "sol_sonnet_opus_reasoning": "medium",
+    "deepseek_reasoning": "low"
+  },
+  "configs": {
+    "generation": "configs/generation.pilot-balanced.approved.yaml",
+    "judging": "configs/judges.pilot-frontier.approved.yaml",
+    "sanity": "configs/sanity.m6-frontier.approved.yaml"
+  },
+  "config_sha256": {
+    "generation": "c01a8635e7e7abf7db048b7ef14ed5fec6291f6f76f7501aaa9c800887d6a57b",
+    "judging": "16845d8bb0a6c1e5e9536dd257ddd92366f4ed685737ddfb6120ae744696dbe4",
+    "sanity": "16845d8bb0a6c1e5e9536dd257ddd92366f4ed685737ddfb6120ae744696dbe4"
+  },
+  "queue": ".cache/m6-frontier-live/queue",
+  "account_setting_changes_owner_only": true,
+  "account_changes_performed": false,
+  "protocol_frozen": false,
+  "m7_authorized": false,
+  "execution_complete": true,
+  "additional_calls_after_completion_authorized": false,
+  "preflight_evidence": ".cache/m6-frontier-live/preflight.json",
+  "sanity_ready": true,
+  "sanity_run_id": "m6-sanity-frontier-v1",
+  "sanity_pass_counts": {
+    "opus": {
+      "correct": 12,
+      "critical_correct": 7
+    },
+    "deepseek": {
+      "correct": 12,
+      "critical_correct": 7
+    }
+  },
+  "generation_complete": true,
+  "generation_run_id": "m6-balanced-generation-v1",
+  "judging_preflight_evidence": ".cache/m6-frontier-live/judging-preflight.json",
+  "final_owner_review_pending": true,
+  "additional_paid_calls_authorized": false,
+  "run_ids": {
+    "generation": "m6-balanced-generation-v1",
+    "evaluation": "m6-balanced-evaluation-v1",
+    "sanity": "m6-sanity-frontier-v1"
+  },
+  "actual_additional_spending_usd": "0.63380695272",
+  "unused_additional_allowance_usd": "2.36619304728",
+  "project_accounted_usd": "1.57759404896",
+  "new_calls": 80,
+  "operational_retries": 0,
+  "truncations": 0,
+  "generation_cache_hits": 20,
+  "judgment_cache_hits": 12,
+  "zero_call_resumes_verified": true,
+  "completed_at": "2026-12-13T20:50:49.613849+00:00"
+}

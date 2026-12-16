@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-12-13T20:26:52.819303+00:00",
+  "milestone": "M6",
+  "status": "model_choices_approved_paid_revalidation_pending",
+  "model_choices_approved": true,
+  "paid_execution_authorized": false,
+  "protocol_frozen": false,
+  "m7_authorized": false,
+  "owner_only_account_changes": true,
+  "owner_selection": "Sonnet and Sol/Neon generators plus smaller Qwen contrast; frontier Opus and outside-family DeepSeek judges.",
+  "configurations": {
+    "generation": "configs/generation.pilot-balanced.proposed.yaml",
+    "judging": "configs/judges.pilot-frontier.proposed.yaml",
+    "sanity": "configs/sanity.m6-frontier.proposed.yaml",
+    "benchmark_generation": "configs/generation.benchmark-balanced.proposed.yaml",
+    "benchmark_judging": "configs/judges.benchmark-frontier.proposed.yaml"
+  },
+  "preflight": [
+    {
+      "model": "openai/gpt-6.2-sol",
+      "endpoint": "openai",
+      "canonical_model": "openai/gpt-6.2-sol-20261117",
+      "reasoning_effort": "medium",
+      "max_tokens": 16384,
+      "selected_snapshot": "catalog/m6-2026-12-13-balanced/openai--gpt-6.2-sol-endpoints.json",
+      "fresh_effective_metadata_matches": true
+    },
+    {
+      "model": "anthropic/claude-sonnet-5.5",
+      "endpoint": "anthropic",
+      "canonical_model": "anthropic/claude-sonnet-5.5-20260928",
+      "reasoning_effort": "medium",
+      "max_tokens": 16384,
+      "selected_snapshot": "catalog/m6-2026-12-13-balanced/anthropic--claude-sonnet-5.5-endpoints.json",
+      "fresh_effective_metadata_matches": true
+    },
+    {
+      "model": "google/gemini-4-neon",
+      "endpoint": "google-vertex/global",
+      "canonical_model": "google/gemini-4-neon-20261118",
+      "reasoning_effort": "medium",
+      "max_tokens": 16384,
+      "selected_snapshot": "catalog/m6-2026-12-13/google--gemini-4-neon-endpoints.json",
+      "fresh_effective_metadata_matches": true
+    },
+    {
+      "model": "qwen/qwen4-35b-a3b",
+      "endpoint": "alibaba",
+      "canonical_model": "qwen/qwen4-35b-a3b-20261203",
+      "reasoning_effort": "high",
+      "max_tokens": 16384,
+      "selected_snapshot": "catalog/m6-2026-12-13/qwen--qwen4-35b-a3b-endpoints.json",
+      "fresh_effective_metadata_matches": true
+    },
+    {
+      "model": "anthropic/claude-opus-5.5",
+      "endpoint": "anthropic",
+      "canonical_model": "anthropic/claude-opus-5.5-20260921",
+      "reasoning_effort": "medium",
+      "max_tokens": 16384,
+      "selected_snapshot": "catalog/m6-2026-12-13-balanced/anthropic--claude-opus-5.5-endpoints.json",
+      "fresh_effective_metadata_matches": true
+    },
+    {
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "endpoint": "deepinfra/fp8",
+      "canonical_model": "deepseek/deepseek-v4.1-flash-20261017",
+      "reasoning_effort": "low",
+      "max_tokens": 16384,
+      "selected_snapshot": "catalog/m6-2026-12-13/deepseek--deepseek-v4.1-flash-1017-endpoints.json",
+      "fresh_effective_metadata_matches": true
+    }
+  ],
+  "proposed_settings": {
+    "all_max_tokens": 16384,
+    "sonnet_generator_reasoning": "medium",
+    "sol_generator_reasoning": "medium",
+    "opus_judge_reasoning": "medium",
+    "deepseek_judge_reasoning": "low",
+    "timeout_seconds": 240,
+    "max_attempts": 3,
+    "sdk_retries": 0
+  },
+  "counts": {
+    "generation_cohort": 40,
+    "unchanged_generation_cache_hits": 20,
+    "new_generations": 20,
+    "fresh_sanity_judgments": 24,
+    "pilot_judgments": 48,
+    "unchanged_judgment_cache_hits": 12,
+    "new_pilot_judgments": 36,
+    "planned_new_calls_before_retries": 80
+  },
+  "indicative_revalidation_cost_usd": {
+    "generation": "0.360535",
+    "judging": "0.744852476",
+    "sanity": "0.106270072",
+    "total": "1.211657548"
+  },
+  "proposed_additional_spend_cap_usd": "3",
+  "project_accounted_usd": "0.94378709624",
+  "budget_policy": "Zero configured allowance until explicit paid approval. After approval, bound added spending to $3 on the same cumulative m6-pilot ledger; no automatic cap increase. Reserve each call; pause if completion cannot fit.",
+  "cost_limitations": "Historical Luna/Haiku/Sonnet token use repriced for Sol/Sonnet/Opus; new output/reasoning and judge input lengths are unknown. Cold full-capacity scenarios are saved separately and can exceed the proposed allowance. Replan judging from saved new answers before dispatch.",
+  "same_family_limitation": "Opus judges Sonnet answers; blinding does not eliminate style/family preference. DeepSeek supplies an outside-family view. Both candidates in each comparison share the same generator.",
+  "acceptance": [
+    "Both judges pass >=11/12 and all 7 critical sanity cases in a complete fresh 24-case suite.",
+    "40 valid pilot generations, 40 base judgments and 8 reversed audits; no truncation or missing results.",
+    "Exact-request caching only; preserved old runs and charges; complete known billing; zero-call resume.",
+    "Update measured benchmark projection, validate artifacts, then seek final protocol freeze; no M7 execution."
+  ],
+  "execution_order": [
+    "Fresh 24-case sanity suite for Opus medium and DeepSeek low.",
+    "Collect 20 changed-generator responses; reuse only exact unchanged Gemini/Qwen requests.",
+    "Replan all 48 pilot judgments using saved answers, reuse exact unchanged DeepSeek requests only.",
+    "Report revised-panel diagnostics, spending and measured full-run forecast; stop at M6."
+  ],
+  "stop_rules": [
+    "Pause on truncation at 16384, unsupported routing/parameter, unknown billing, failed sanity gate, or insufficient reservation allowance.",
+    "No model/provider/effort/token change, selective quality retry, reduced cohort, or paid scope expansion."
+  ],
+  "historical_evidence": {
+    "generation": "m6-pilot-generation-v5",
+    "evaluation": "m6-pilot-evaluation-v7",
+    "sanity": "m6-sanity-low-panel-v1",
+    "valid_for_new_panel": false
+  },
+  "proxy_benchmark_projection": {
+    "benchmark_sha256": "381f7d0dbe9db7c37f54ef2c4f7ff6d3730b3ee9ce5ce82b705767c1fc6725f6",
+    "generation_requests": 400,
+    "base_judgments": 400,
+    "audit_judgments": 80,
+    "planned_calls": 880,
+    "first_pass_usd": "14.570981600442",
+    "components_usd": {
+      "generation/claude": "2.497229378566",
+      "generation/gemini": "2.933245021154",
+      "generation/gpt": "1.116886828178",
+      "generation/qwen": "0.067171870179",
+      "judging/deepseek": "0.204758080937",
+      "judging/opus": "7.751690421428"
+    },
+    "maximum_observed_output_scenario_usd": "36.796446213970",
+    "retry_contingency_fraction": "0.25",
+    "with_contingency_usd": "45.99555776746250",
+    "three_attempt_scenario_usd": "110.389338641910",
+    "project_spent_including_pilot_usd": "0.94378709624",
+    "projected_cumulative_usd": "46.93934486370250",
+    "headroom_usd": "1",
+    "fits_project_with_headroom": false,
+    "method": "Category/model/condition pilot output and input-token/UTF-8-byte ratios applied to all benchmark prompts; judge inputs reuse corresponding pilot candidate texts; highest catalog text/cache/reasoning prices; no assumed cache discounts; audit weight 1.2.",
+    "limitations": "One task per category, unknown benchmark answer lengths and changing reasoning usage; maximum observed outputs and 25% contingency are scenarios, not confidence intervals or guaranteed bounds. Full-run authorization remains required.",
+    "basis": "Historical Luna/Haiku/Sonnet responses repriced for Sol/Sonnet/Opus; not measured revised-panel evidence.",
+    "current_panel_live_validated": false
+  },
+  "proposed_effective_cumulative_m6_stage_limit_usd": "3.90496188920"
+}

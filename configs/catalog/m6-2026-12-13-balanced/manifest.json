@@ -1,0 +1,36 @@
+{
+  "retrieved_at": "2026-12-13T20:26:52.819303+00:00",
+  "inference_calls": 0,
+  "files": {
+    "models.json": {
+      "url": "https://openrouter.ai/api/v1/models",
+      "source_sha256": "dbc2808d5f205311d25c9c61a52ed6757ec9c677a62e9fdc2b1ee941c41a3780",
+      "transformation": "Retain only requested model records; preserve each record unchanged.",
+      "sha256": "b2bccdecd1496c85f27e8bd867f1d8d15ec65f38ca6e6e95cebb452cf1243653"
+    },
+    "openai--gpt-6.2-sol-endpoints.json": {
+      "url": "https://openrouter.ai/api/v1/models/openai/gpt-6.2-sol/endpoints",
+      "sha256": "3b4036ea332f0119e2188f6067d4104b930d58b0deb51628934cf0bae392634f"
+    },
+    "anthropic--claude-sonnet-5.5-endpoints.json": {
+      "url": "https://openrouter.ai/api/v1/models/anthropic/claude-sonnet-5.5/endpoints",
+      "sha256": "7ef86f99f08112d5f9ab1d51fca670c50809996b5531dde2795a438c83bf024b"
+    },
+    "google--gemini-4-neon-endpoints.json": {
+      "url": "https://openrouter.ai/api/v1/models/google/gemini-4-neon/endpoints",
+      "sha256": "5efbeacd838235a1a39aeb1ddd712775b6de243de071757511ed6d3dd39677b5"
+    },
+    "qwen--qwen4-35b-a3b-endpoints.json": {
+      "url": "https://openrouter.ai/api/v1/models/qwen/qwen4-35b-a3b/endpoints",
+      "sha256": "9cc7d63bd03a993bfb639cf92e91448125dc1871874c232ff995597c178a985e"
+    },
+    "anthropic--claude-opus-5.5-endpoints.json": {
+      "url": "https://openrouter.ai/api/v1/models/anthropic/claude-opus-5.5/endpoints",
+      "sha256": "4fda0394717bcf8cc956663fa345a5b009540e32e4273e5a7027682cc10512ff"
+    },
+    "deepseek--deepseek-v4.1-flash-1017-endpoints.json": {
+      "url": "https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash-1017/endpoints",
+      "sha256": "0d84ee09fee75399ff24d1740148e72a0bfec64a5b0cc9f5e5a59afdabb7be9f"
+    }
+  }
+}

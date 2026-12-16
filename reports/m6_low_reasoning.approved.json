@@ -1,0 +1,37 @@
+{
+  "recorded_at": "2026-12-13T14:35:20.511880+00:00",
+  "status": "owner_approved",
+  "change": "Only DeepSeek judge reasoning_effort: implicit catalog default high -> explicit low, for every comparison; retain 16384 token ceiling",
+  "capability_evidence": {
+    "catalog": "configs/catalog/m6-2026-12-13/models.json",
+    "endpoint": "deepinfra/fp8",
+    "reasoning_effort_low_advertised": true
+  },
+  "judge_config": "configs/judges.pilot-v3.yaml",
+  "judge_config_sha256": "bbc89061c407bdde4aa3d461399aa21d2b14f8dc010e7538166c6b6cc7df3bf1",
+  "sanity_config": "configs/sanity.m6-low.yaml",
+  "sanity_config_sha256": "77e67987f217917c49476bdfdc0dce77d38db3f9e4c37560e0cf5ee179efb025",
+  "new_sanity_run_id": "m6-sanity-low-panel-v1",
+  "new_pilot_evaluation_run_id": "m6-pilot-evaluation-v7",
+  "generation_source_run_id": "m6-pilot-generation-v5",
+  "cached_unchanged_sonnet_judgments": 8,
+  "pending_pilot_judgments": 40,
+  "fresh_complete_sanity_calls": 24,
+  "pilot_pending_estimate_usd": "3.278379644",
+  "sanity_estimate_usd": "2.150855364",
+  "combined_additional_first_pass_estimate_usd": "5.429235008",
+  "shared_stage_cap_usd": "10",
+  "key_total_limit_usd": "11",
+  "no_cap_increase_requested": true,
+  "account_setting_changes_owner_only": true,
+  "m6_spent_so_far_usd": "0.69583243680",
+  "project_spent_so_far_usd": "0.73465764384",
+  "readiness_gate": "Both judges must pass the complete 12-case suite, at least 11/12 and every critical case; no quality retries.",
+  "preservation": "All previous generation, sanity and partial-judging cohorts retained; reuse only identical successful Sonnet requests; recompute every DeepSeek judgment at the new uniform setting.",
+  "stop_conditions": [
+    "Any further truncation or missing-cost issue.",
+    "Failed final sanity gate.",
+    "Insufficient remaining approved allowance."
+  ],
+  "new_paid_calls_authorized": true
+}
